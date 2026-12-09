@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimTrail</title>
+<meta name="claude:search" content="Landing page for ClaimTrail, an iPhone app that keeps a home insurance claim organized from the first photo to the final payment. Warm golden-hour cabin illustration, feature list, pricing and a Coming soon to the App Store badge with an email signup for launch news. App marketing website, product homepage.">
+<meta name="description" content="ClaimTrail keeps your home insurance claim organized, from the first photo to the final payment. For homeowners and renters. Coming soon to the App Store.">
+<style>
+/* VOICE: warm, calm, reassuring — someone who's been through a claim.
+   IDEA: the app's own golden-hour trail home; the page walks that path.
+   PICTURE: the app's cabin landscape, large, in the first screen.
+   COLOUR and TYPE: the app's cream, rust, dusk and forest; system sans like the app.
+   LAYOUT: hero with scene, features, how it works, pricing, dusk closing band, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#F7F1E6,#211C18);--card:light-dark(#EFE5D3,#2E2722);--line:light-dark(#E0D2BB,#43392F);--ink:light-dark(#2A2620,#F4EBDD);--soft:light-dark(#4A3F35,#D9CBB4);--muted:light-dark(#6B5D4E,#B9AA93);--accent:#B5532E;--accentText:light-dark(#8F3F22,#E89A74);--green:light-dark(#4F6B4A,#9DB88F);--dusk:#3B3330;--glow:#F6C36A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
+a{color:var(--accentText)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(5vw,18px)}
+.store{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:8px 22px;border-radius:14px;background:#111;color:#fff;text-decoration:none;font-weight:600;font-size:17px;line-height:1.1;box-shadow:0 6px 18px rgba(42,38,32,.18)}
+.store small{display:block;font-size:12px;font-weight:500;opacity:.8}
+.store:focus-visible,.btn:focus-visible,.signup button:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+.soon{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:8px 20px;border-radius:14px;background:#111;color:#fff;font-weight:600;font-size:17px;line-height:1.1}
+.soon small{display:block;font-size:12px;font-weight:500;opacity:.8}
+.signup{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;max-width:30em}
+.signup input{flex:1 1 220px;min-height:50px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line);background:light-dark(#fff,#2E2722);color:var(--ink);font:inherit;font-size:16px}
+.signup input:focus{outline:none;border-color:var(--accent)}
+.signup button{min-height:50px;padding:0 20px;border:0;border-radius:14px;background:var(--accent);color:#FFF8EE;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.signup button[disabled]{opacity:.6;cursor:default}
+.msg{flex-basis:100%;margin:0;font-size:15px;min-height:1.4em;color:var(--muted)}
+.msg.ok{color:var(--green);font-weight:600}.msg.err{color:#B5532E}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:700;font-size:21px;letter-spacing:-.5px}
+.brand svg{width:32px;height:32px;flex:none}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:14px;background:var(--accent);color:#FFF8EE;text-decoration:none;font-weight:600;font-size:16px}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ClaimTrail home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EFC596"/><rect x="24" y="18" width="52" height="72" rx="6" fill="#8A5233"/><rect x="30" y="26" width="40" height="58" rx="3" fill="#F7F1E6"/><rect x="40" y="13" width="20" height="10" rx="3" fill="#3B3330"/><rect x="43" y="38" width="14" height="9" fill="#B5532E"/><polygon points="40,39 50,31 60,39" fill="#B5532E"/><path d="M35 59 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="58" width="17" height="3.5" rx="1.5" fill="#C9B79E"/><path d="M35 71 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="70" width="12" height="3.5" rx="1.5" fill="#C9B79E"/></svg>
+      ClaimTrail
+    </a>
+    <a class="btn" href="#signup">Get notified</a>
+  </div>
+</header>
+
+<style>
+.hero{padding:clamp(28px,5vw,72px) 0 clamp(36px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:700}
+.hero p.lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft);margin:18px 0 26px;max-width:32em}
+.hero .note{margin:16px 0 0;font-size:15px;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.scene{position:relative;aspect-ratio:390/300;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(90,58,37,.22);background:#F3D4AE}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.smoke{animation:drift 6s ease-in-out infinite;transform-origin:290px 210px}
+@keyframes drift{50%{transform:translate(4px,-5px);opacity:.75}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scene{order:-1;border-radius:22px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Let’s get you back home.</h1>
+      <p class="lead">ClaimTrail keeps your home insurance claim organized, from the first photo of the damage to the final payment. Everything your adjuster needs, in one place on your iPhone.</p>
+      <div class="soon" aria-label="Coming soon to the App Store">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><small>Coming soon to the</small>App Store</span>
+      </div>
+      <p class="note" id="signup">For homeowners and renters. Free to start. Get an email the day it launches:</p>
+      <form class="signup" data-signup novalidate>
+        <label for="email1" class="sr">Email address</label>
+        <input id="email1" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+        <button type="submit">Notify me</button>
+        <p class="msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="scene" role="img" aria-label="A cabin in golden-hour hills with a trail leading home">
+      <svg viewBox="0 80 390 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="0" y="-600" width="390" height="980" fill="#F3D4AE"/>
+        <rect y="150" width="390" height="230" fill="#EFC596"/>
+        <circle cx="292" cy="140" r="40" fill="#F8E6C2"/>
+        <polygon points="0,212 38,178 82,198 128,160 172,192 218,166 262,186 308,152 352,182 390,166 390,270 0,270" fill="#C9AE90"/>
+        <polygon points="0,232 60,206 110,226 170,198 230,224 290,204 340,222 390,208 390,280 0,280" fill="#B49A7C"/>
+        <path d="M0 256 Q 80 212 160 238 T 320 228 T 390 232 V380 H0Z" fill="#9C9A72"/>
+        <polygon points="40,236 47,214 54,236" fill="#6E7556"/><polygon points="56,232 64,206 72,232" fill="#6E7556"/><polygon points="100,228 107,208 114,228" fill="#6E7556"/><polygon points="318,228 326,204 334,228" fill="#6E7556"/><polygon points="336,232 343,212 350,232" fill="#6E7556"/>
+        <path d="M0 304 Q 120 262 240 292 T 390 282 V380 H0Z" fill="#6B7650"/>
+        <path d="M70 380 C 130 342, 96 318, 172 304 S 246 296, 236 292" fill="none" stroke="#D6AA78" stroke-width="13" stroke-linecap="round"/>
+        <rect x="228" y="254" width="66" height="40" fill="#8A5233"/>
+        <path d="M228 262H294M228 270H294M228 278H294M228 286H294" stroke="#6F3F26" stroke-width="1.5"/>
+        <rect x="281" y="226" width="8" height="20" fill="#5A4A44"/>
+        <g class="smoke"><circle cx="287" cy="216" r="5" fill="#F4EBDD"/><circle cx="293" cy="205" r="7" fill="#F4EBDD" opacity="0.8"/><circle cx="302" cy="192" r="9" fill="#F4EBDD" opacity="0.55"/></g>
+        <polygon points="220,258 261,226 302,258" fill="#3B3330"/>
+        <rect x="236" y="264" width="15" height="12" fill="#F6C36A"/><rect x="276" y="264" width="12" height="12" fill="#F6C36A"/>
+        <rect x="258" y="268" width="12" height="26" fill="#4E2C1A"/>
+        <rect x="222" y="293" width="78" height="4" fill="#5A3A25"/>
+        <g transform="translate(143.4 273.6) scale(0.8)">
+          <ellipse cx="32" cy="34.5" rx="34" ry="1.8" fill="#000" fill-opacity="0.18"/>
+          <path d="M1 28 V15.5 Q1 12.5 4 11.9 L2 11.9 L4 1.5 H46 L50 11.9 L59 13 Q64 13.6 64 18 V28 Z" fill="#6E8A99"/>
+          <path d="M3.4 1.5 H46.6 L47.6 3.5 H2.6 Z" fill="#F3E7D2"/>
+          <path d="M4.2 10.7 L5.3 3.7 H45.2 L47.4 10.7 Z" fill="#7F969A"/>
+          <rect x="17.1" y="3" width="1.8" height="8.4" fill="#6E8A99"/><rect x="31.1" y="3" width="1.8" height="8.4" fill="#6E8A99"/>
+          <path d="M3 13.7 H58" stroke="#000" stroke-opacity="0.12" stroke-width="0.7"/>
+          <rect x="19" y="14.9" width="3" height="0.9" rx="0.4" fill="#000" fill-opacity="0.28"/><rect x="30" y="14.9" width="3" height="0.9" rx="0.4" fill="#000" fill-opacity="0.28"/>
+          <path d="M47.4 10.9 h2.2 v1.8 h-2.6 z" fill="#2E2A26"/>
+          <path d="M1 25 H64 V28 H1 Z" fill="#2E2A26" fill-opacity="0.55"/>
+          <path d="M3.5 28 V22 L6.5 19 H19.5 L22.5 22 V28 Z" fill="#2E2A26" fill-opacity="0.7"/>
+          <path d="M41.5 28 V22 L44.5 19 H57.5 L60.5 22 V28 Z" fill="#2E2A26" fill-opacity="0.7"/>
+          <path d="M59.5 14.3 h4 v2.2 h-4.8 z" fill="#F6E3B4"/>
+          <rect x="1" y="13.5" width="2" height="3" rx="0.6" fill="#B5532E"/>
+          <path d="M6 0.4 H46 M8 0.4 V2.0 M44 0.4 V2.0" stroke="#2A2620" stroke-width="1.2"/>
+          <circle cx="13" cy="28" r="7.6" fill="#2A2620"/><circle cx="13" cy="28" r="4.4" fill="#BDB5A8"/><path d="M9.2 28 H16.8 M13 24.2 V31.8" stroke="#7F776C" stroke-width="0.7"/><circle cx="13" cy="28" r="1.2" fill="#5A534A"/>
+          <circle cx="51" cy="28" r="7.6" fill="#2A2620"/><circle cx="51" cy="28" r="4.4" fill="#BDB5A8"/><path d="M47.2 28 H54.8 M51 24.2 V31.8" stroke="#7F776C" stroke-width="0.7"/><circle cx="51" cy="28" r="1.2" fill="#5A534A"/>
+        </g>
+        <polygon points="0,380 0,250 16,300 10,300 26,340 18,340 34,380" fill="#3F4A36"/>
+        <polygon points="30,380 44,300 58,380" fill="#46523C"/>
+        <polygon points="390,380 390,240 372,296 380,296 362,340 372,340 352,380" fill="#3F4A36"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.band{padding:clamp(40px,6vw,88px) 0}
+.alt{background:var(--card)}
+.band h2{font-size:clamp(30px,3.6vw,42px);font-weight:700}
+.band .sub{color:var(--muted);margin:12px 0 0;max-width:36em;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:34px}
+.feat{background:var(--bg);border-radius:20px;padding:22px 22px 24px}
+.feat .ic{width:46px;height:46px;border-radius:14px;background:#F6E3C4;display:grid;place-items:center;margin-bottom:14px}
+.feat h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.feat p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section class="band alt" id="features">
+  <div class="wrap">
+    <h2>Your whole claim, in one place</h2>
+    <p class="sub">No more digging through texts, email threads and a shoebox of receipts when your adjuster asks for something.</p>
+    <div class="grid" id="feats"></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:34px;position:relative}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.dot{width:40px;height:40px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
+.step h3{font-size:19px;font-weight:600;margin:6px 0 6px}
+.step p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>Follow the trail home</h2>
+    <p class="sub">ClaimTrail walks you through each part of the claim, so you always know what’s done and what’s next.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:34px}
+.plan{background:var(--bg);border:2px solid var(--line);border-radius:20px;padding:22px}
+.plan.best{border-color:var(--accent)}
+.plan .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--accentText);margin-bottom:8px}
+.plan h3{font-size:19px;font-weight:600}
+.price{font-size:34px;font-weight:700;margin:8px 0 4px;letter-spacing:-.02em;white-space:nowrap}
+.price span{font-size:16px;font-weight:500;color:var(--muted)}
+.plan p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section class="band alt" id="pricing">
+  <div class="wrap">
+    <h2>Free to start. Pay only if you need more.</h2>
+    <p class="sub">Try it with your real claim first. Unlock unlimited photos, receipts and items when you’re ready.</p>
+    <div class="plans" id="plans"></div>
+  </div>
+</section>
+
+<style>
+.closing{position:relative;background:var(--dusk);color:#F4EBDD;padding:clamp(48px,7vw,96px) 0 clamp(90px,10vw,140px);overflow:hidden;text-align:center}
+.closing h2{font-size:clamp(32px,4vw,48px);font-weight:700}
+.closing p{color:#D9CBB4;margin:14px auto 26px;max-width:30em;font-size:18px}
+.closing .signup{margin:0 auto;justify-content:center}
+.closing .signup input{background:#F7F1E6;color:#2A2620;border-color:#5A4E46}
+.closing .msg{text-align:center;color:#D9CBB4}.closing .msg.ok{color:#F6C36A}
+.hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(60px,9vw,120px)}
+</style>
+<section class="closing" id="download">
+  <div class="wrap">
+    <h2>Coming soon for iPhone</h2>
+    <p>Be the first to know when ClaimTrail is on the App Store.</p>
+    <form class="signup" data-signup novalidate>
+        <label for="email2" class="sr">Email address</label>
+        <input id="email2" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+        <button type="submit">Notify me</button>
+        <p class="msg" role="status" aria-live="polite"></p>
+      </form>
+  </div>
+  <svg class="hills" viewBox="0 0 390 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 34 Q 60 14 120 28 T 250 22 T 390 26 V60 H0Z" fill="#4A3F38"/>
+    <path d="M0 46 Q 90 30 190 42 T 390 38 V60 H0Z" fill="#2E2724"/>
+  </svg>
+</section>
+
+<style>
+footer{padding:28px 0 36px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--muted)}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Jansen Labs LLC. ClaimTrail is not an insurance company.</span>
+    <nav>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  const ic = (d, extra = '') => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8F3F22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/>${extra}</svg>`;
+  const feats = [
+    { i: ic('M4 7h3l2-3h6l2 3h3v13H4z', '<circle cx="12" cy="13" r="4"/>'), t: 'Photos, receipts and belongings', d: 'Photograph the damage room by room, keep every receipt and list what you lost, with quantities and values.' },
+    { i: ic('M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'), t: 'Snap a receipt, details fill in', d: 'Take a photo of a receipt and the store, date and total are filled in for you.' },
+    { i: ic('M4 12l16-8-6 16-3-7z'), t: 'One summary for your adjuster', d: 'Send a clean claim summary PDF in one tap, choosing exactly what to include.' },
+    { i: ic('M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v12', '<circle cx="12" cy="12" r="9"/>'), t: 'Track every payment', d: 'See what your insurer has paid, what’s still owed and what you’ve spent while you’re out of your home.' },
+    { i: ic('M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'), t: 'A log of every call', d: 'Keep notes from every call and email with your adjuster, so nothing gets lost or forgotten.' },
+    { i: ic('M8 11V8a4 4 0 0 1 8 0v3', '<rect x="5" y="11" width="14" height="10" rx="2"/>'), t: 'Backed up and private', d: 'Your claim is backed up to your account, so it’s safe even if you lose your phone. Only you can see it.' },
+  ];
+  document.getElementById('feats').innerHTML = feats.map(f => `<div class="feat"><div class="ic">${f.i}</div><h3>${f.t}</h3><p>${f.d}</p></div>`).join('');
+
+  const check = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+  const steps = [
+    { t: 'Document the damage', d: 'Add photos, receipts and the things you lost, with ClaimTrail suggesting what to capture.' },
+    { t: 'Send it to your adjuster', d: 'Email your claim summary or a reimbursement request with everything attached.' },
+    { t: 'Track it until you’re home', d: 'Follow repairs, payments and next steps until the claim is complete.' },
+  ];
+  document.getElementById('steps').innerHTML = steps.map(s => `<div class="step"><div class="dot">${check}</div><div><h3>${s.t}</h3><p>${s.d}</p></div></div>`).join('');
+
+  const plans = [
+    { t: 'Free', p: '$0', d: 'Up to 10 photos, 3 receipts and 5 items, plus a preview of your claim summary.' },
+    { t: 'Whole Claim Pass', p: '$19.99', u: ' one time', d: 'Everything unlocked for your whole claim. One payment, no subscription.', tag: 'Best for longer claims', best: true },
+    { t: 'Monthly Pass', p: '$4.99', u: ' / month', d: 'Everything unlocked, month to month. Cancel anytime.' },
+  ];
+  // Email signup: saved to the ClaimTrail Supabase project (table: waitlist).
+  const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co';
+  const KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
+  const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  document.querySelectorAll('[data-signup]').forEach((f) => {
+    const input = f.querySelector('input'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
+    const say = (t, cls) => { msg.textContent = t; msg.className = 'msg' + (cls ? ' ' + cls : ''); };
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = input.value.trim().toLowerCase();
+      if (!EMAIL.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
+      btn.disabled = true; say('Adding you…');
+      try {
+        const res = await fetch(SB + '/rest/v1/waitlist', {
+          method: 'POST',
+          headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+          body: JSON.stringify({ email, source: 'website' }),
+        });
+        if (res.ok || res.status === 409) { say('You’re on the list. We’ll email you when ClaimTrail launches.', 'ok'); input.value = ''; }
+        else say('That didn’t go through. Please try again in a moment.', 'err');
+      } catch (err) {
+        say('Couldn’t connect. Please check your connection and try again.', 'err');
+      } finally { btn.disabled = false; }
+    });
+  });
+
+  document.getElementById('plans').innerHTML = plans.map(p => `<div class="plan${p.best ? ' best' : ''}">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}<h3>${p.t}</h3><div class="price">${p.p}<span>${p.u || ''}</span></div><p>${p.d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
