@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send feedback – ClaimTrail</title>
+<meta name="description" content="Tell the ClaimTrail team what’s working, what’s confusing and what’s broken.">
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F1E6,#211C18);--card:light-dark(#EFE5D3,#2E2722);--line:light-dark(#E0D2BB,#43392F);--ink:light-dark(#2A2620,#F4EBDD);--soft:light-dark(#4A3F35,#D9CBB4);--muted:light-dark(#6B5D4E,#B9AA93);--accent:#B5532E;--accentText:light-dark(#8F3F22,#E89A74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--accentText)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;max-width:1160px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:700;font-size:21px;letter-spacing:-.5px}
+.brand svg{width:32px;height:32px;flex:none}
+main{padding:clamp(28px,5vw,56px) 0 48px}
+h1{font-size:clamp(32px,4.5vw,44px);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.date{color:var(--muted);margin:0 0 24px;font-size:15px}
+.summary{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 28px}
+.summary h2{margin-top:0}
+h2{font-size:22px;line-height:1.25;margin:34px 0 8px;letter-spacing:-.01em}
+p,li{color:var(--soft)}
+ul{padding-left:1.2em}li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;max-width:1160px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}footer a{color:var(--muted)}
+.lead{font-size:18px;color:var(--soft);margin:0 0 24px}
+form{display:flex;flex-direction:column;gap:22px}
+fieldset{border:0;margin:0;padding:0}
+legend,label.q{display:block;font-weight:600;font-size:17px;color:var(--ink);margin:0 0 8px}
+.hint{font-weight:400;color:var(--muted);font-size:15px}
+.rating{display:flex;gap:8px;max-width:440px}
+.rating input{position:absolute;opacity:0;width:1px;height:1px}
+.rating label{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:56px;padding:6px 10px;border-radius:14px;border:1.5px solid var(--line);background:light-dark(#fff,#2E2722);cursor:pointer;font-size:14px;color:var(--soft);text-align:center}
+.rating label b{font-size:20px;color:var(--ink)}
+.rating input:checked+label{border-color:var(--accent);background:var(--card);color:var(--ink)}
+.rating input:focus-visible+label{outline:3px solid #F6C36A;outline-offset:2px}
+textarea,select,input[type=email]{width:100%;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:light-dark(#fff,#2E2722);color:var(--ink);font:inherit;font-size:16px}
+textarea{min-height:110px;resize:vertical}
+select,input[type=email]{min-height:50px}
+textarea:focus,select:focus,input[type=email]:focus{outline:none;border-color:var(--accent)}
+.send{align-self:flex-start;min-height:52px;padding:0 26px;border:0;border-radius:14px;background:var(--accent);color:#FFF8EE;font:inherit;font-weight:600;font-size:17px;cursor:pointer}
+.send[disabled]{opacity:.6;cursor:default}
+.msg{margin:0;min-height:1.4em;font-size:16px;color:var(--muted)}
+.msg.err{color:#B5532E}
+.thanks{background:var(--card);border-radius:22px;padding:28px 24px;text-align:center}
+.thanks h2{margin:0 0 8px;font-size:26px}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/" aria-label="ClaimTrail home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EFC596"/><rect x="24" y="18" width="52" height="72" rx="6" fill="#8A5233"/><rect x="30" y="26" width="40" height="58" rx="3" fill="#F7F1E6"/><rect x="40" y="13" width="20" height="10" rx="3" fill="#3B3330"/><rect x="43" y="38" width="14" height="9" fill="#B5532E"/><polygon points="40,39 50,31 60,39" fill="#B5532E"/><path d="M35 59 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="58" width="17" height="3.5" rx="1.5" fill="#C9B79E"/><path d="M35 71 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="70" width="12" height="3.5" rx="1.5" fill="#C9B79E"/></svg>ClaimTrail</a></div></header>
+<main><div class="wrap">
+<h1>Send feedback</h1>
+<p class="lead">Thanks for trying ClaimTrail. Tell us what’s working and what isn’t. It takes about a minute, and every note is read.</p>
+
+<form id="fb" novalidate>
+  <fieldset>
+    <legend>How is ClaimTrail working for you?</legend>
+    <div class="rating">
+      <input type="radio" name="rating" id="r1" value="1"><label for="r1"><b>1</b>Not well</label>
+      <input type="radio" name="rating" id="r2" value="2"><label for="r2"><b>2</b></label>
+      <input type="radio" name="rating" id="r3" value="3"><label for="r3"><b>3</b>Okay</label>
+      <input type="radio" name="rating" id="r4" value="4"><label for="r4"><b>4</b></label>
+      <input type="radio" name="rating" id="r5" value="5"><label for="r5"><b>5</b>Great</label>
+    </div>
+  </fieldset>
+
+  <div>
+    <label class="q" for="area">Which part is this about? <span class="hint">(optional)</span></label>
+    <select id="area" name="area">
+      <option value="">Choose one</option>
+      <option>Setting up my claim</option>
+      <option>Home</option>
+      <option>Evidence (photos, receipts, items)</option>
+      <option>Receipt scanning</option>
+      <option>Log</option>
+      <option>Trail</option>
+      <option>Money</option>
+      <option>Unlocking or paying</option>
+      <option>Account, sign-in or backup</option>
+      <option>Emails and PDF summaries</option>
+      <option>Something else</option>
+    </select>
+  </div>
+
+  <div>
+    <label class="q" for="broken">What’s confusing, missing or broken?</label>
+    <textarea id="broken" name="broken" maxlength="4000" placeholder="What were you trying to do, and what happened?"></textarea>
+  </div>
+
+  <div>
+    <label class="q" for="working">What’s working well? <span class="hint">(optional)</span></label>
+    <textarea id="working" name="working" maxlength="4000"></textarea>
+  </div>
+
+  <div>
+    <label class="q" for="email">Your email <span class="hint">(optional, if you’d like a reply)</span></label>
+    <input type="email" id="email" name="email" autocomplete="email" maxlength="200">
+  </div>
+
+  <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="msg" id="msg" role="status"></p>
+  <button class="send" type="submit">Send feedback</button>
+</form>
+
+<div class="thanks" id="thanks" hidden>
+  <h2>Thank you!</h2>
+  <p>Your feedback was sent. It really helps.</p>
+  <p><a href="/feedback.html">Send more</a></p>
+</div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Jansen Labs LLC. ClaimTrail is not an insurance company.</span><nav><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:support@claimtrail.app">support@claimtrail.app</a></nav></div></footer>
+<script>
+// Saved to the ClaimTrail Supabase project (table: feedback). The app opens this page
+// with ?from=app&v=<version> so we know where the note came from.
+const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co';
+const KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const q = new URLSearchParams(location.search);
+const f = document.getElementById('fb'), msg = document.getElementById('msg'), btn = f.querySelector('.send');
+const say = (t, err) => { msg.textContent = t; msg.className = 'msg' + (err ? ' err' : ''); };
+f.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const v = (n) => (f.elements[n].value || '').trim();
+  const rating = Number((f.querySelector('input[name=rating]:checked') || {}).value) || null;
+  const broken = v('broken'), working = v('working'), email = v('email').toLowerCase();
+  if (!rating && !broken && !working) { say('Add a rating or a few words first.', true); return; }
+  if (email && !EMAIL.test(email)) { say('That email doesn’t look right. You can also leave it blank.', true); f.elements.email.focus(); return; }
+  const done = () => { f.hidden = true; document.getElementById('thanks').hidden = false; window.scrollTo(0, 0); };
+  // Bot check: people never fill the hidden field, and take more than 3 seconds.
+  if (v('website') || performance.now() < 3000) { done(); return; }
+  btn.disabled = true; say('Sending…');
+  try {
+    const res = await fetch(SB + '/rest/v1/feedback', {
+      method: 'POST',
+      headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ rating, area: v('area') || null, broken: broken || null, working: working || null, email: email || null,
+        source: q.get('from') === 'app' ? 'app' : 'website', app_version: (q.get('v') || '').slice(0, 40) || null }),
+    });
+    if (res.ok) done(); else say('That didn’t go through. Please try again, or email support@claimtrail.app.', true);
+  } catch (err) {
+    say('Couldn’t connect. Please check your connection and try again.', true);
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
