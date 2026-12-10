@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email confirmed – ClaimTrail</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F1E6,#211C18);--card:light-dark(#EFE5D3,#2E2722);--line:light-dark(#E0D2BB,#43392F);--ink:light-dark(#2A2620,#F4EBDD);--soft:light-dark(#4A3F35,#D9CBB4);--muted:light-dark(#6B5D4E,#B9AA93);--accent:#B5532E;--accentText:light-dark(#8F3F22,#E89A74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--accentText)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;max-width:1160px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:700;font-size:21px;letter-spacing:-.5px}
+.brand svg{width:32px;height:32px;flex:none}
+main{padding:clamp(28px,5vw,56px) 0 48px}
+h1{font-size:clamp(32px,4.5vw,44px);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.date{color:var(--muted);margin:0 0 24px;font-size:15px}
+.summary{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 28px}
+.summary h2{margin-top:0}
+h2{font-size:22px;line-height:1.25;margin:34px 0 8px;letter-spacing:-.01em}
+p,li{color:var(--soft)}
+ul{padding-left:1.2em}li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;max-width:1160px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}footer a{color:var(--muted)}
+.box{background:var(--card);border-radius:22px;padding:28px 24px;text-align:center;max-width:520px;margin:0 auto}
+.icon{width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;background:#4F6B4A}
+.icon.err{background:var(--accent)}
+.box h1{font-size:30px;margin:0 0 8px}
+.box p{margin:0 0 6px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/" aria-label="ClaimTrail home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EFC596"/><rect x="24" y="18" width="52" height="72" rx="6" fill="#8A5233"/><rect x="30" y="26" width="40" height="58" rx="3" fill="#F7F1E6"/><rect x="40" y="13" width="20" height="10" rx="3" fill="#3B3330"/><rect x="43" y="38" width="14" height="9" fill="#B5532E"/><polygon points="40,39 50,31 60,39" fill="#B5532E"/><path d="M35 59 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="58" width="17" height="3.5" rx="1.5" fill="#C9B79E"/><path d="M35 71 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="70" width="12" height="3.5" rx="1.5" fill="#C9B79E"/></svg>ClaimTrail</a></div></header>
+<main><div class="wrap">
+<div class="box" id="ok">
+<div class="icon" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFF8EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+<h1>Your email is confirmed</h1>
+<p>Go back to the ClaimTrail app and sign in with your email and password.</p>
+<p>You can close this page.</p>
+</div>
+<div class="box" id="err" hidden>
+<div class="icon err" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFF8EE" stroke-width="2.6" stroke-linecap="round"><path d="M12 7v6"/><path d="M12 17h.01"/></svg></div>
+<h1>That link didn’t work</h1>
+<p>It may have expired or already been used. Try signing in to the ClaimTrail app. If your email still isn’t confirmed, sign up again to get a new link.</p>
+<p>Need help? <a href="mailto:support@claimtrail.app">support@claimtrail.app</a></p>
+</div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Jansen Labs LLC. ClaimTrail is not an insurance company.</span><nav><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:support@claimtrail.app">support@claimtrail.app</a></nav></div></footer>
+<script>
+// Supabase adds #error=... to this address when a confirmation link is expired or already used.
+if (/(^|[#&?])error=/.test(location.hash + location.search)) {
+  document.getElementById('ok').hidden = true;
+  document.getElementById('err').hidden = false;
+}
+</script>
+</body>
+</html>
