@@ -78,6 +78,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
       <p class="note" id="signup">For homeowners and renters. Free to start. Get an email the day it launches:</p>
       <form class="signup" data-signup novalidate>
         <label for="email1" class="sr">Email address</label>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <input id="email1" type="email" name="email" placeholder="Your email" autocomplete="email" required>
         <button type="submit">Notify me</button>
         <p class="msg" role="status" aria-live="polite"></p>
@@ -195,6 +196,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
     <p>Be the first to know when ClaimTrail is on the App Store.</p>
     <form class="signup" data-signup novalidate>
         <label for="email2" class="sr">Email address</label>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <input id="email2" type="email" name="email" placeholder="Your email" autocomplete="email" required>
         <button type="submit">Notify me</button>
         <p class="msg" role="status" aria-live="polite"></p>
@@ -254,10 +256,12 @@ footer a{color:var(--muted)}
   const KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
   const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   document.querySelectorAll('[data-signup]').forEach((f) => {
-    const input = f.querySelector('input'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
+    const input = f.querySelector('input[type=email]'), trap = f.querySelector('input[name=website]'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
     const say = (t, cls) => { msg.textContent = t; msg.className = 'msg' + (cls ? ' ' + cls : ''); };
     f.addEventListener('submit', async (e) => {
       e.preventDefault();
+      // Bot check: people never see or fill the hidden field, and take more than 2 seconds.
+      if ((trap && trap.value) || performance.now() < 2000) { say('You’re on the list. We’ll email you when ClaimTrail launches.', 'ok'); input.value = ''; return; }
       const email = input.value.trim().toLowerCase();
       if (!EMAIL.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
       btn.disabled = true; say('Adding you…');
