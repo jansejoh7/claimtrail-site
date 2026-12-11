@@ -8,8 +8,10 @@ This runs automatically every Tuesday and Friday. Each run publishes exactly one
 2. Research the topic with web search before writing. Use reputable sources: state insurance departments, NAIC (content.naic.org), United Policyholders (uphelp.org), insurer help pages and major consumer finance publications. Never copy text; write everything in your own words.
 3. Write the guide body to `_guides/<slug>.html`, following the format below.
 4. In `_tools/guides.json`, fill in for that guide: `published` (today, YYYY-MM-DD), `description` (one sentence, under 160 characters, for Google), `cta_title` and `cta_text` (a waitlist pitch tied to the topic, like the recoverable-depreciation entry). Keep `title`, `slug` and `section` as they are.
-5. Run `python3 _tools/build.py`, then `python3 _tools/check.py`. If the check fails, fix the guide and run both again. Never push a guide that fails the check.
-6. Commit with the message `Guide: <title>` and push to `main`. GitHub Pages publishes it within a few minutes.
+5. Make the Pinterest Pin image: `python3 _marketing/pin.py <slug>` (writes `pins/<slug>.png`). Open the image and check the text is fully readable and not covered by the cabin scene.
+6. Run `python3 _tools/build.py`, then `python3 _tools/check.py`. If the check fails, fix the guide and run both again. Never push a guide that fails the check.
+7. Commit with the message `Guide: <title>` and push to `main`. GitHub Pages publishes it within a few minutes.
+8. Report back, for John to post on Pinterest: the guide title, the guide link (https://claimtrail.app/guides/<slug>.html), the Pin image link (https://claimtrail.app/pins/<slug>.png), a Pin title (under 100 characters) and a Pin description (2 sentences ending with "Free guide at claimtrail.app"). If file sending is available, also send the Pin image file.
 
 ## Format (copy the structure of `_guides/recoverable-depreciation.html`)
 

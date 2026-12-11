@@ -56,7 +56,8 @@ SIGNUP_JS = '''<script>
 })();
 </script>'''
 
-def page(path, title, desc, body, extra_css='', script='', jsonld=None):
+def page(path, title, desc, body, extra_css='', script='', jsonld=None, image=None):
+    og_img = f'<meta property="og:image" content="https://claimtrail.app{image}">\n<meta name="twitter:card" content="summary_large_image">' if image else ''
     ld = f'<script type="application/ld+json">{json.dumps(jsonld)}</script>' if jsonld else ''
     html = f'''<!DOCTYPE html>
 <html lang="en">
@@ -70,6 +71,7 @@ def page(path, title, desc, body, extra_css='', script='', jsonld=None):
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="https://claimtrail.app{path}">
 <meta property="og:type" content="article">
+{og_img}
 {ld}
 <style>{CSS}{EXTRA}{extra_css}</style>
 </head>
@@ -98,7 +100,8 @@ for g in published:
     body = open(f"{SITE}/_guides/{g['slug']}.html").read()
     path = f"/guides/{g['slug']}.html"
     cta = signup('guide-' + g['slug'][:40], g.get('cta_title') or DEFAULT_CTA[0], g.get('cta_text') or DEFAULT_CTA[1])
-    page(path, f"{g['title']} | ClaimTrail", g.get('description', g['title']), body + cta,
+    pin_img = f"/pins/{g['slug']}.png" if os.path.exists(f"{SITE}/pins/{g['slug']}.png") else None
+    page(path, f"{g['title']} | ClaimTrail", g.get('description', g['title']), body + cta, image=pin_img,
          jsonld={"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "datePublished": g['published'],
                  "dateModified": g.get('updated', g['published']), "author": {"@type": "Organization", "name": "ClaimTrail"},
                  "publisher": {"@type": "Organization", "name": "Jansen Labs LLC"}})
