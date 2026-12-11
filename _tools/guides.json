@@ -1,0 +1,214 @@
+{
+  "tools": [
+    {
+      "path": "/tools/held-back-calculator.html",
+      "title": "Held-back money calculator",
+      "blurb": "see what you’re owed, what’s still owed and what’s held back."
+    }
+  ],
+  "guides": [
+    {
+      "slug": "recoverable-depreciation",
+      "title": "What is recoverable depreciation, and how do you get it back?",
+      "section": "Getting paid",
+      "search": "recoverable depreciation, holdback insurance",
+      "links_to": "/tools/held-back-calculator.html",
+      "description": "Why your first insurance check is smaller than the estimate, how recoverable depreciation works, and the steps to get your held-back money before the deadline.",
+      "cta_title": "Never lose track of what’s held back",
+      "cta_text": "ClaimTrail shows what’s been paid, what’s still owed and the checklist to get your held-back money, all in one place. Coming soon to iPhone.",
+      "published": "2026-12-10"
+    },
+    {
+      "slug": "first-48-hours-after-home-damage",
+      "title": "Your first 48 hours after home damage: an insurance checklist",
+      "section": "First steps",
+      "search": "what to do after house damage insurance, first steps after house fire or flood",
+      "links_to": "/guides/recoverable-depreciation.html",
+      "published": null
+    },
+    {
+      "slug": "document-damage-for-insurance",
+      "title": "How to document damage for an insurance claim (photos that get paid)",
+      "section": "Evidence",
+      "search": "how to document damage for insurance claim photos",
+      "links_to": "/guides/first-48-hours-after-home-damage.html",
+      "published": null
+    },
+    {
+      "slug": "insurance-check-less-than-estimate",
+      "title": "Why your insurance check is less than the estimate",
+      "section": "Getting paid",
+      "search": "insurance check less than estimate, deductible and depreciation",
+      "links_to": "/tools/held-back-calculator.html",
+      "published": null
+    },
+    {
+      "slug": "acv-vs-replacement-cost",
+      "title": "Actual cash value vs. replacement cost, in plain English",
+      "section": "Getting paid",
+      "search": "actual cash value vs replacement cost",
+      "links_to": "/tools/held-back-calculator.html",
+      "published": null
+    },
+    {
+      "slug": "receipts-to-keep-during-a-claim",
+      "title": "What receipts to keep during an insurance claim (and what you can claim)",
+      "section": "Evidence",
+      "search": "can I claim hotel on insurance, additional living expenses",
+      "links_to": "/guides/document-damage-for-insurance.html",
+      "published": null
+    },
+    {
+      "slug": "home-inventory-list-for-a-claim",
+      "title": "How to make a home inventory list for a claim",
+      "section": "Evidence",
+      "search": "contents list insurance claim, home inventory for insurance",
+      "links_to": "/guides/document-damage-for-insurance.html",
+      "published": null
+    },
+    {
+      "slug": "talking-to-your-adjuster",
+      "title": "How to talk to your adjuster: what to ask and what to write down",
+      "section": "Working with your insurer",
+      "search": "questions to ask insurance adjuster",
+      "links_to": "/guides/first-48-hours-after-home-damage.html",
+      "published": null
+    },
+    {
+      "slug": "water-damage-claim-step-by-step",
+      "title": "Water damage claim: step by step, from drying out to repairs",
+      "section": "By type of damage",
+      "search": "water damage insurance claim process",
+      "links_to": "/guides/document-damage-for-insurance.html",
+      "published": null
+    },
+    {
+      "slug": "what-is-a-supplement",
+      "title": "What an insurance supplement is and how to ask for one",
+      "section": "Getting paid",
+      "search": "insurance supplement, estimate missing items",
+      "links_to": "/guides/insurance-check-less-than-estimate.html",
+      "published": null
+    },
+    {
+      "slug": "additional-living-expenses",
+      "title": "Additional living expenses: what insurance pays while you’re out of your home",
+      "section": "Getting paid",
+      "search": "loss of use coverage, additional living expenses hotel",
+      "links_to": "/guides/receipts-to-keep-during-a-claim.html",
+      "published": null
+    },
+    {
+      "slug": "fire-damage-claim-step-by-step",
+      "title": "House fire insurance claim: step by step",
+      "section": "By type of damage",
+      "search": "house fire insurance claim process",
+      "links_to": "/guides/first-48-hours-after-home-damage.html",
+      "published": null
+    },
+    {
+      "slug": "roof-and-storm-damage-claim",
+      "title": "Roof and storm damage claims: what to expect",
+      "section": "By type of damage",
+      "search": "roof damage insurance claim, hail wind damage claim",
+      "links_to": "/guides/document-damage-for-insurance.html",
+      "published": null
+    },
+    {
+      "slug": "mortgage-company-on-insurance-check",
+      "title": "Why your mortgage company is on your insurance check (and how to get it released)",
+      "section": "Getting paid",
+      "search": "mortgage company on insurance check, endorse insurance check lender",
+      "links_to": "/guides/insurance-check-less-than-estimate.html",
+      "published": null
+    },
+    {
+      "slug": "choosing-a-contractor-during-a-claim",
+      "title": "Choosing a contractor during an insurance claim",
+      "section": "Repairs",
+      "search": "how to choose contractor insurance claim, contractor bids vs insurance estimate",
+      "links_to": "/guides/what-is-a-supplement.html",
+      "published": null
+    },
+    {
+      "slug": "renters-insurance-claim-guide",
+      "title": "Renters insurance claims: what’s covered and how to file",
+      "section": "By type of policy",
+      "search": "renters insurance claim process",
+      "links_to": "/guides/home-inventory-list-for-a-claim.html",
+      "published": null
+    },
+    {
+      "slug": "claim-denied-or-underpaid",
+      "title": "What to do if your claim is denied or underpaid",
+      "section": "Working with your insurer",
+      "search": "insurance claim denied what to do, claim underpaid",
+      "links_to": "/guides/talking-to-your-adjuster.html",
+      "published": null
+    },
+    {
+      "slug": "how-long-does-a-claim-take",
+      "title": "How long does a home insurance claim take?",
+      "section": "First steps",
+      "search": "how long does home insurance claim take, insurance claim timeline",
+      "links_to": "/guides/talking-to-your-adjuster.html",
+      "published": null
+    },
+    {
+      "slug": "mold-after-water-damage",
+      "title": "Mold after water damage: what insurance usually covers",
+      "section": "By type of damage",
+      "search": "is mold covered by homeowners insurance after water damage",
+      "links_to": "/guides/water-damage-claim-step-by-step.html",
+      "published": null
+    },
+    {
+      "slug": "debris-removal-coverage",
+      "title": "Debris removal coverage: who pays to clear the damage",
+      "section": "Getting paid",
+      "search": "debris removal coverage homeowners insurance",
+      "links_to": "/guides/fire-damage-claim-step-by-step.html",
+      "published": null
+    },
+    {
+      "slug": "code-upgrade-ordinance-or-law",
+      "title": "Ordinance or law coverage: paying for code upgrades during repairs",
+      "section": "Repairs",
+      "search": "ordinance or law coverage, code upgrade insurance",
+      "links_to": "/guides/choosing-a-contractor-during-a-claim.html",
+      "published": null
+    },
+    {
+      "slug": "public-adjuster-vs-insurance-adjuster",
+      "title": "Public adjuster vs. insurance adjuster: what’s the difference?",
+      "section": "Working with your insurer",
+      "search": "public adjuster vs insurance adjuster, should I hire a public adjuster",
+      "links_to": "/guides/claim-denied-or-underpaid.html",
+      "published": null
+    },
+    {
+      "slug": "claim-deadlines-to-know",
+      "title": "Insurance claim deadlines every homeowner should know",
+      "section": "First steps",
+      "search": "insurance claim deadlines, time limit to file home insurance claim",
+      "links_to": "/guides/recoverable-depreciation.html",
+      "published": null
+    },
+    {
+      "slug": "wildfire-smoke-damage-claim",
+      "title": "Wildfire smoke damage claims: what to know",
+      "section": "By type of damage",
+      "search": "smoke damage insurance claim wildfire",
+      "links_to": "/guides/fire-damage-claim-step-by-step.html",
+      "published": null
+    },
+    {
+      "slug": "frozen-pipe-burst-claim",
+      "title": "Burst pipe and frozen pipe claims: what’s covered",
+      "section": "By type of damage",
+      "search": "frozen pipe burst insurance claim",
+      "links_to": "/guides/water-damage-claim-step-by-step.html",
+      "published": null
+    }
+  ]
+}
