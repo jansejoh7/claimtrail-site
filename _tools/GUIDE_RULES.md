@@ -13,7 +13,7 @@ This runs automatically every Tuesday and Friday. Each run publishes exactly one
 5. Make the Pinterest Pin image: `python3 _marketing/pin.py <slug>` (writes `pins/<slug>.png`). Open the image and check the text is fully readable and not covered by the cabin scene.
 6. Run `python3 _tools/build.py`, then `python3 _tools/check.py`. If the check fails, fix the guide and run both again. Never push a guide that fails the check.
 7. Commit with the message `Guide: <title>` and push to `main`. GitHub Pages publishes it within a few minutes.
-8. Pinterest posts the Pin automatically from `guides/feed.xml` (rebuilt by build.py) within about a day. Report back: the guide title, the guide link (https://claimtrail.app/guides/<slug>.html), the Pin image link (https://claimtrail.app/pins/<slug>.png), a Pin title (under 100 characters) and a Pin description (2 sentences ending with "Track your claim with the ClaimTrail app at claimtrail.app"). If file sending is available, also send the Pin image file.
+8. Pinterest posts the Pin automatically from `guides/feed.xml` (rebuilt by build.py) within about a day. Report back: the guide title, the guide link (https://claimtrail.app/guides/<slug>.html), the Pin image link (https://claimtrail.app/pins/<slug>.png), a Pin title (under 100 characters) and a Pin description (2 sentences ending with "Track your claim with the ClaimTrail app at claimtrail.app"). If file sending is available, also send the Pin image file. If Pinterest auto-publish is not connected yet, also give John the step-by-step to post the Pin by hand (Create › Pin, upload image, title, description, link to the guide, board, Publish).
 
 ## Format (copy the structure of `_guides/recoverable-depreciation.html`)
 
