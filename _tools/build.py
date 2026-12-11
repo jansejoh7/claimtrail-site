@@ -123,4 +123,30 @@ last = max([g.get('updated', g['published']) for g in published])
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>https://claimtrail.app{u}</loc><lastmod>{d or last}</lastmod></url>\n' for u, d in urls) + '</urlset>\n'
 open(f'{SITE}/sitemap.xml', 'w').write(sm)
 open(f'{SITE}/robots.txt', 'w').write('User-agent: *\nAllow: /\nDisallow: /confirmed.html\n\nSitemap: https://claimtrail.app/sitemap.xml\n')
-print(f'built {len(published)} guides')
+
+# RSS feed of guides, newest first. Pinterest's "Auto-publish" reads it and makes a Pin from each
+# new guide using its Pin image (pins/<slug>.png). Also works in any feed reader.
+from email.utils import format_datetime
+from datetime import datetime, timezone
+from xml.sax.saxutils import escape as xesc
+items = ''
+for g in sorted(published, key=lambda x: x['published'], reverse=True):
+    url = f"https://claimtrail.app/guides/{g['slug']}.html"
+    pub = format_datetime(datetime.strptime(g['published'], '%Y-%m-%d').replace(hour=18, tzinfo=timezone.utc))
+    img = f"https://claimtrail.app/pins/{g['slug']}.png"
+    has_img = os.path.exists(f"{SITE}/pins/{g['slug']}.png")
+    media = f'<media:content url="{img}" medium="image" type="image/png" width="1000" height="1500"/><enclosure url="{img}" type="image/png" length="0"/>' if has_img else ''
+    items += f"""  <item><title>{xesc(g['title'])}</title><link>{url}</link><guid isPermaLink="true">{url}</guid><pubDate>{pub}</pubDate><description>{xesc(g.get('description', g['title']) + ' Free guide at claimtrail.app')}</description>{media}</item>\n"""
+feed = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ClaimTrail insurance claim guides</title>
+  <link>https://claimtrail.app/guides/</link>
+  <atom:link href="https://claimtrail.app/guides/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Plain-language help for homeowners and renters in the middle of an insurance claim.</description>
+  <language>en-us</language>
+{items}</channel>
+</rss>
+"""
+open(f'{SITE}/guides/feed.xml', 'w').write(feed)
+print(f'built {len(published)} guides and the feed')

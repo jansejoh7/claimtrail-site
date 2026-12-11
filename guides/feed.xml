@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ClaimTrail insurance claim guides</title>
+  <link>https://claimtrail.app/guides/</link>
+  <atom:link href="https://claimtrail.app/guides/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Plain-language help for homeowners and renters in the middle of an insurance claim.</description>
+  <language>en-us</language>
+  <item><title>What is recoverable depreciation, and how do you get it back?</title><link>https://claimtrail.app/guides/recoverable-depreciation.html</link><guid isPermaLink="true">https://claimtrail.app/guides/recoverable-depreciation.html</guid><pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate><description>Why your first insurance check is smaller than the estimate, how recoverable depreciation works, and the steps to get your held-back money before the deadline. Free guide at claimtrail.app</description><media:content url="https://claimtrail.app/pins/recoverable-depreciation.png" medium="image" type="image/png" width="1000" height="1500"/><enclosure url="https://claimtrail.app/pins/recoverable-depreciation.png" type="image/png" length="0"/></item>
+</channel>
+</rss>
