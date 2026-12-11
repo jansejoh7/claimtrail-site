@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Held-back money calculator: what’s still owed on your insurance claim | ClaimTrail</title>
+<meta name="description" content="Free calculator: enter your insurance estimate, depreciation, deductible and payments to see what you’re owed, what’s still owed and what’s held back until repairs are done.">
+<link rel="canonical" href="https://claimtrail.app/tools/held-back-calculator.html">
+<meta property="og:title" content="Held-back money calculator: what’s still owed on your insurance claim | ClaimTrail">
+<meta property="og:description" content="Free calculator: enter your insurance estimate, depreciation, deductible and payments to see what you’re owed, what’s still owed and what’s held back until repairs are done.">
+<meta property="og:url" content="https://claimtrail.app/tools/held-back-calculator.html">
+<meta property="og:type" content="article">
+
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F1E6,#211C18);--card:light-dark(#EFE5D3,#2E2722);--line:light-dark(#E0D2BB,#43392F);--ink:light-dark(#2A2620,#F4EBDD);--soft:light-dark(#4A3F35,#D9CBB4);--muted:light-dark(#6B5D4E,#B9AA93);--accent:#B5532E;--accentText:light-dark(#8F3F22,#E89A74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--accentText)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;max-width:1160px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:700;font-size:21px;letter-spacing:-.5px}
+.brand svg{width:32px;height:32px;flex:none}
+main{padding:clamp(28px,5vw,56px) 0 48px}
+h1{font-size:clamp(32px,4.5vw,44px);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.date{color:var(--muted);margin:0 0 24px;font-size:15px}
+.summary{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 28px}
+.summary h2{margin-top:0}
+h2{font-size:22px;line-height:1.25;margin:34px 0 8px;letter-spacing:-.01em}
+p,li{color:var(--soft)}
+ul{padding-left:1.2em}li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;max-width:1160px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}footer a{color:var(--muted)}
+
+.crumb{font-size:15px;color:var(--muted);margin:0 0 10px}.crumb a{color:var(--muted)}
+.answer{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 8px}
+.answer p{margin:0;color:var(--ink)}
+table.ex{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:16px}
+table.ex td{padding:10px 4px;border-bottom:1px solid var(--line);color:var(--soft)}
+table.ex td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+table.ex tr.tot td{border-bottom:0;font-weight:700;color:var(--ink)}
+.cta{background:var(--card);border-radius:22px;padding:22px 22px 18px;margin:36px 0 0}
+.cta h2{margin-top:0}
+.signup{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.signup input[type=email]{flex:1 1 220px;min-height:50px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line);background:light-dark(#fff,#2E2722);color:var(--ink);font:inherit;font-size:16px}
+.signup button,.btnlink{min-height:50px;padding:0 20px;border:0;border-radius:14px;background:var(--accent);color:#FFF8EE;font:inherit;font-weight:600;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.signup button[disabled]{opacity:.6}
+.msg{flex-basis:100%;margin:0;font-size:15px;min-height:1.4em;color:var(--muted)}.msg.ok{color:#4F6B4A;font-weight:600}.msg.err{color:#B5532E}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.note{font-size:15px;color:var(--muted)}
+
+.calc{background:var(--card);border-radius:22px;padding:20px;display:grid;gap:14px}
+.calc label{display:block;font-weight:600;color:var(--ink);font-size:16px;margin:0 0 6px}
+.calc .hint{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:2px}
+.money{position:relative}.money span{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:17px}
+.money input{width:100%;min-height:50px;padding:0 14px 0 28px;border-radius:14px;border:1.5px solid var(--line);background:light-dark(#fff,#2E2722);color:var(--ink);font:inherit;font-size:17px}
+.money input:focus{outline:none;border-color:var(--accent)}
+.res{background:#3B3330;color:#F7F1E6;border-radius:22px;padding:20px;margin:16px 0 0}
+.res .big{font-size:40px;font-weight:700;letter-spacing:-.02em;color:#F6C36A;margin:2px 0 4px}
+.res .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #5A4E46;font-size:16px;color:#D9CBB4}
+.res .row b{color:#F7F1E6;font-variant-numeric:tabular-nums}
+.res .lbl{color:#D9CBB4;font-size:15px;margin:0}
+.bar{height:10px;border-radius:5px;background:#5A4E46;margin:12px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:#F6C36A;width:0}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/" aria-label="ClaimTrail home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EFC596"/><rect x="24" y="18" width="52" height="72" rx="6" fill="#8A5233"/><rect x="30" y="26" width="40" height="58" rx="3" fill="#F7F1E6"/><rect x="40" y="13" width="20" height="10" rx="3" fill="#3B3330"/><rect x="43" y="38" width="14" height="9" fill="#B5532E"/><polygon points="40,39 50,31 60,39" fill="#B5532E"/><path d="M35 59 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="58" width="17" height="3.5" rx="1.5" fill="#C9B79E"/><path d="M35 71 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="70" width="12" height="3.5" rx="1.5" fill="#C9B79E"/></svg>ClaimTrail</a><nav style="display:flex;gap:18px;font-size:16px;font-weight:600"><a href="/guides/" style="color:var(--ink);text-decoration:none">Guides</a><a href="/#signup" style="color:var(--accentText);text-decoration:none">Get notified</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/guides/">Guides</a> › Tools</p>
+<h1>Held-back money calculator</h1>
+<p class="date">Free · works on your phone · nothing you type is saved or sent</p>
+<p>Enter the numbers from your insurer’s estimate and the payments you’ve received. You’ll see what you’re owed in total, what’s still owed, and how much is being held back until repairs are done.</p>
+
+<form class="calc" id="calc" novalidate>
+<div><label for="rcv">Replacement cost (total of the estimate)<span class="hint">Often called RCV on the estimate summary.</span></label><div class="money"><span>$</span><input id="rcv" inputmode="decimal" autocomplete="off" placeholder="18,420"></div></div>
+<div><label for="dep">Recoverable depreciation<span class="hint">The depreciation you can get back. Leave blank if you don’t know it yet.</span></label><div class="money"><span>$</span><input id="dep" inputmode="decimal" autocomplete="off" placeholder="4,170"></div></div>
+<div><label for="nrd">Non-recoverable depreciation (if any)<span class="hint">Depreciation your policy won’t pay back. Usually $0 on a replacement cost policy.</span></label><div class="money"><span>$</span><input id="nrd" inputmode="decimal" autocomplete="off" placeholder="0"></div></div>
+<div><label for="ded">Your deductible</label><div class="money"><span>$</span><input id="ded" inputmode="decimal" autocomplete="off" placeholder="1,000"></div></div>
+<div><label for="paid">Payments received so far<span class="hint">Add up every check or transfer from your insurer for this claim.</span></label><div class="money"><span>$</span><input id="paid" inputmode="decimal" autocomplete="off" placeholder="13,250"></div></div>
+</form>
+
+<div class="res" aria-live="polite">
+<p class="lbl">Still owed to you</p>
+<div class="big" id="owedLeft">$0.00</div>
+<div class="bar"><i id="bar"></i></div>
+<p class="lbl" id="pct">Enter your numbers above.</p>
+<div class="row" style="margin-top:10px"><span>Total you should receive</span><b id="total">$0.00</b></div>
+<div class="row"><span>Expected first payment (actual cash value)</span><b id="acv">$0.00</b></div>
+<div class="row"><span>Held back until repairs are done</span><b id="held">$0.00</b></div>
+<div class="row"><span>Received so far</span><b id="rcvd">$0.00</b></div>
+</div>
+<p class="note" id="explain" style="margin-top:12px"></p>
+
+<h2>How it works</h2>
+<ul>
+<li><strong>Total you should receive</strong> = replacement cost − non-recoverable depreciation − deductible.</li>
+<li><strong>Expected first payment</strong> = that total − recoverable depreciation.</li>
+<li><strong>Held back</strong> = the recoverable depreciation, paid after repairs or replacement are done and you send proof.</li>
+</ul>
+<p>Not sure what these terms mean? Read <a href="/guides/recoverable-depreciation.html">What is recoverable depreciation, and how do you get it back?</a></p>
+<p class="note">These numbers are estimates from what you entered, not legal or financial advice. Your insurer’s statements are the official record, and some claims include extra payments (like living costs) that this calculator doesn’t cover.</p>
+<div class="cta" id="signup"><h2>Track this automatically</h2><p>ClaimTrail keeps these numbers up to date as payments come in, and gives you the checklist to get your held-back money. Coming soon to iPhone.</p>
+<form class="signup" data-signup data-source="tool-heldback" novalidate><input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label for="em-tool-heldback" style="position:absolute;left:-9999px">Your email</label><input id="em-tool-heldback" type="email" name="email" placeholder="Your email" autocomplete="email" required><button type="submit">Notify me</button><p class="msg" role="status"></p></form></div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Jansen Labs LLC. ClaimTrail is not an insurance company.</span><nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:support@claimtrail.app">support@claimtrail.app</a></nav></div></footer>
+<script>
+(() => {
+  const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co', KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
+  const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  document.querySelectorAll('[data-signup]').forEach((f) => {
+    const input = f.querySelector('input[type=email]'), trap = f.querySelector('input[name=website]'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
+    const say = (t, c) => { msg.textContent = t; msg.className = 'msg' + (c ? ' ' + c : ''); };
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const ok = 'You’re on the list. We’ll email you when ClaimTrail launches.';
+      if ((trap && trap.value) || performance.now() < 2000) { say(ok, 'ok'); input.value = ''; return; }
+      const email = input.value.trim().toLowerCase();
+      if (!EMAIL.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
+      btn.disabled = true; say('Adding you…');
+      try {
+        const res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: f.dataset.source || 'website' }) });
+        if (res.ok || res.status === 409) { say(ok, 'ok'); input.value = ''; } else say('That didn’t go through. Please try again in a moment.', 'err');
+      } catch (err) { say('Couldn’t connect. Please check your connection and try again.', 'err'); } finally { btn.disabled = false; }
+    });
+  });
+})();
+</script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const cents = (s) => Math.round((parseFloat(String(s).replace(/[^0-9.]/g, '')) || 0) * 100);
+  const fmt = (c) => (c < 0 ? '-$' : '$') + (Math.abs(c) / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const ids = ['rcv', 'dep', 'nrd', 'ded', 'paid'];
+  const run = () => {
+    const [rcv, dep, nrd, ded, paid] = ids.map((i) => cents($(i).value));
+    const total = Math.max(rcv - nrd - ded, 0);
+    const held = Math.min(dep, total);
+    const acv = Math.max(total - held, 0);
+    const left = Math.max(total - paid, 0);
+    $('total').textContent = fmt(total); $('acv').textContent = fmt(acv); $('held').textContent = fmt(held);
+    $('rcvd').textContent = fmt(paid); $('owedLeft').textContent = fmt(left);
+    const pct = total ? Math.min(paid / total, 1) : 0;
+    $('bar').style.width = Math.round(pct * 100) + '%';
+    $('pct').textContent = total ? `${Math.round(pct * 100)}% of what you’re owed has been paid.` : 'Enter your numbers above.';
+    let ex = '';
+    if (total && paid > total) ex = `You’ve received ${fmt(paid - total)} more than this estimate. That can happen when other coverages, like living costs, are paid too.`;
+    else if (total && held && paid >= acv && left > 0) ex = `It looks like you’ve received the first payment. The rest, about ${fmt(left)}, is usually released once repairs are done and you send your final invoice and photos.`;
+    else if (total && left > 0) ex = `You’re still owed ${fmt(left)}. Check your policy for the deadline to claim held-back money.`;
+    else if (total) ex = 'It looks like everything on this estimate has been paid.';
+    $('explain').textContent = ex;
+  };
+  ids.forEach((i) => $(i).addEventListener('input', run));
+  run();
+})();
+</script>
+</body>
+</html>
