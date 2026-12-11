@@ -64,6 +64,7 @@ table.ex tr.tot td{border-bottom:0;font-weight:700;color:var(--ink)}
 .res .lbl{color:#D9CBB4;font-size:15px;margin:0}
 .bar{height:10px;border-radius:5px;background:#5A4E46;margin:12px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:#F6C36A;width:0}
 </style>
+<script src="/from.js"></script>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="/" aria-label="ClaimTrail home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EFC596"/><rect x="24" y="18" width="52" height="72" rx="6" fill="#8A5233"/><rect x="30" y="26" width="40" height="58" rx="3" fill="#F7F1E6"/><rect x="40" y="13" width="20" height="10" rx="3" fill="#3B3330"/><rect x="43" y="38" width="14" height="9" fill="#B5532E"/><polygon points="40,39 50,31 60,39" fill="#B5532E"/><path d="M35 59 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="58" width="17" height="3.5" rx="1.5" fill="#C9B79E"/><path d="M35 71 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="70" width="12" height="3.5" rx="1.5" fill="#C9B79E"/></svg>ClaimTrail</a><nav style="display:flex;gap:18px;font-size:16px;font-weight:600"><a href="/guides/" style="color:var(--ink);text-decoration:none">Guides</a><a href="/#signup" style="color:var(--accentText);text-decoration:none">Get notified</a></nav></div></header>
@@ -108,6 +109,7 @@ table.ex tr.tot td{border-bottom:0;font-weight:700;color:var(--ink)}
 <script>
 (() => {
   const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co', KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
+  const withFrom = (s) => { const w = window.ctFrom && window.ctFrom(); return w ? `${s} · from ${w.ch} · landed ${w.page}`.slice(0, 200) : s; };
   const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   document.querySelectorAll('[data-signup]').forEach((f) => {
     const input = f.querySelector('input[type=email]'), trap = f.querySelector('input[name=website]'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
@@ -120,7 +122,8 @@ table.ex tr.tot td{border-bottom:0;font-weight:700;color:var(--ink)}
       if (!EMAIL.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
       btn.disabled = true; say('Adding you…');
       try {
-        const res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: f.dataset.source || 'website' }) });
+        let res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: withFrom(f.dataset.source || 'website') }) });
+        if (!res.ok && res.status !== 409) res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: f.dataset.source || 'website' }) });
         if (res.ok || res.status === 409) { say(ok, 'ok'); input.value = ''; } else say('That didn’t go through. Please try again in a moment.', 'err');
       } catch (err) { say('Couldn’t connect. Please check your connection and try again.', 'err'); } finally { btn.disabled = false; }
     });

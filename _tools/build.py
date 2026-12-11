@@ -36,6 +36,7 @@ def signup(source, title='Get ClaimTrail when it launches', text='ClaimTrail tra
 SIGNUP_JS = '''<script>
 (() => {
   const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co', KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
+  const withFrom = (s) => { const w = window.ctFrom && window.ctFrom(); return w ? `${s} · from ${w.ch} · landed ${w.page}`.slice(0, 200) : s; };
   const EMAIL = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/;
   document.querySelectorAll('[data-signup]').forEach((f) => {
     const input = f.querySelector('input[type=email]'), trap = f.querySelector('input[name=website]'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
@@ -48,7 +49,8 @@ SIGNUP_JS = '''<script>
       if (!EMAIL.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
       btn.disabled = true; say('Adding you…');
       try {
-        const res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: f.dataset.source || 'website' }) });
+        let res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: withFrom(f.dataset.source || 'website') }) });
+        if (!res.ok && res.status !== 409) res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: f.dataset.source || 'website' }) });
         if (res.ok || res.status === 409) { say(ok, 'ok'); input.value = ''; } else say('That didn’t go through. Please try again in a moment.', 'err');
       } catch (err) { say('Couldn’t connect. Please check your connection and try again.', 'err'); } finally { btn.disabled = false; }
     });
@@ -74,6 +76,7 @@ def page(path, title, desc, body, extra_css='', script='', jsonld=None, image=No
 {og_img}
 {ld}
 <style>{CSS}{EXTRA}{extra_css}</style>
+<script src="/from.js"></script>
 </head>
 <body>
 {HEADER}
@@ -136,7 +139,7 @@ for g in sorted(published, key=lambda x: x['published'], reverse=True):
     img = f"https://claimtrail.app/pins/{g['slug']}.png"
     has_img = os.path.exists(f"{SITE}/pins/{g['slug']}.png")
     media = f'<media:content url="{img}" medium="image" type="image/png" width="1000" height="1500"/><enclosure url="{img}" type="image/png" length="0"/>' if has_img else ''
-    items += f"""  <item><title>{xesc(g['title'])}</title><link>{url}</link><guid isPermaLink="true">{url}</guid><pubDate>{pub}</pubDate><description>{xesc(g.get('description', g['title']) + ' Track your claim with the ClaimTrail app at claimtrail.app')}</description>{media}</item>\n"""
+    items += f"""  <item><title>{xesc(g['title'])}</title><link>{url}?ref=pinterest</link><guid isPermaLink="true">{url}</guid><pubDate>{pub}</pubDate><description>{xesc(g.get('description', g['title']) + ' Track your claim with the ClaimTrail app at claimtrail.app')}</description>{media}</item>\n"""
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
