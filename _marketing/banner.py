@@ -29,7 +29,7 @@ d = ImageDraw.Draw(img)
 x = SX + 20
 img.alpha_composite(LOGO.resize((120, 120), Image.LANCZOS), (x, SY + 48))
 d.text((x + 150, SY + 52), 'ClaimTrail', font=font('ExtraBold', 104), fill=RUSTT)
-d.text((x, SY + 200), 'Insurance claims, explained simply.', font=font('Bold', 58), fill=INK)
-d.text((x, SY + 288), 'Tips for homeowners & renters  ·  claimtrail.app', font=font('Medium', 40), fill=SOFT)
+d.text((x, SY + 200), 'Your whole insurance claim, in one app.', font=font('Bold', 58), fill=INK)
+d.text((x, SY + 288), 'Photos, receipts & payments  ·  claimtrail.app', font=font('Medium', 40), fill=SOFT)
 out = sys.argv[1] if len(sys.argv) > 1 else 'banner.png'
 img.convert('RGB').save(out, optimize=True); print(out)

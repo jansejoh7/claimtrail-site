@@ -136,7 +136,7 @@ for g in sorted(published, key=lambda x: x['published'], reverse=True):
     img = f"https://claimtrail.app/pins/{g['slug']}.png"
     has_img = os.path.exists(f"{SITE}/pins/{g['slug']}.png")
     media = f'<media:content url="{img}" medium="image" type="image/png" width="1000" height="1500"/><enclosure url="{img}" type="image/png" length="0"/>' if has_img else ''
-    items += f"""  <item><title>{xesc(g['title'])}</title><link>{url}</link><guid isPermaLink="true">{url}</guid><pubDate>{pub}</pubDate><description>{xesc(g.get('description', g['title']) + ' Free guide at claimtrail.app')}</description>{media}</item>\n"""
+    items += f"""  <item><title>{xesc(g['title'])}</title><link>{url}</link><guid isPermaLink="true">{url}</guid><pubDate>{pub}</pubDate><description>{xesc(g.get('description', g['title']) + ' Track your claim with the ClaimTrail app at claimtrail.app')}</description>{media}</item>\n"""
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>

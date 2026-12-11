@@ -71,10 +71,12 @@ def end(spec):
         if b < 1: layer.putalpha(layer.getchannel('A').point(lambda v: int(v * b)))
         img.alpha_composite(layer)
         c = prog(t, .7, .5)
-        y = text_block(img, 'Full free guide:', font('SemiBold', 54), 500, (91, 74, 58), c, (1 - c) * 20)
-        text_block(img, spec['guide'], font('Bold', 62), y + 10, INK, c, (1 - c) * 20, maxw=900, lh=1.2)
+        # the end card sells the app, not the guide
+        y = text_block(img, 'Track every photo, receipt', font('Bold', 66), 500, INK, c, (1 - c) * 20, maxw=940, lh=1.2)
+        y = text_block(img, '& payment in one app.', font('Bold', 66), y, INK, c, (1 - c) * 20, maxw=940, lh=1.2)
+        text_block(img, 'Get every dollar you\u2019re owed.', font('SemiBold', 50), y + 24, (91, 74, 58), c, (1 - c) * 20, maxw=940)
         e = prog(t, 1.3, .5)
-        chip(img, 'claimtrail.app/guides', W / 2, 900, e, bg=RUST, fg=(255, 248, 238), size=46)
+        chip(img, 'Get ClaimTrail \u00b7 claimtrail.app', W / 2, 900, e, bg=RUST, fg=(255, 248, 238), size=46)
         return img
     return f, 4.6
 
