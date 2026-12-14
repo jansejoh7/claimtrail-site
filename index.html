@@ -234,9 +234,9 @@ footer a{color:var(--muted)}
     { i: ic('M4 7h3l2-3h6l2 3h3v13H4z', '<circle cx="12" cy="13" r="4"/>'), t: 'Photos, receipts and belongings', d: 'Photograph the damage room by room, keep every receipt and list what you lost, with quantities and values.' },
     { i: ic('M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'), t: 'Snap a receipt, details fill in', d: 'Take a photo of a receipt and the store, date and total are filled in for you.' },
     { i: ic('M4 12l16-8-6 16-3-7z'), t: 'One summary for your adjuster', d: 'Send a clean claim summary PDF in one tap, choosing exactly what to include.' },
-    { i: ic('M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v12', '<circle cx="12" cy="12" r="9"/>'), t: 'Track every payment', d: 'See what your insurer has paid, what’s still owed and what you’ve spent while you’re out of your home.' },
-    { i: ic('M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'), t: 'A log of every call', d: 'Keep notes from every call and email with your adjuster, so nothing gets lost or forgotten.' },
-    { i: ic('M8 11V8a4 4 0 0 1 8 0v3', '<rect x="5" y="11" width="14" height="10" rx="2"/>'), t: 'Backed up and private', d: 'Your claim is backed up to your account, so it’s safe even if you lose your phone. Only you can see it.' },
+    { i: ic('M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v12', '<circle cx="12" cy="12" r="9"/>'), t: 'See what you’re still owed', d: 'What’s been paid and what’s still held back, for each coverage, plus what you’ve spent while you’re out of your home.' },
+    { i: ic('M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'), t: 'A log of every contact', d: 'Keep notes from every call and email with your adjuster, contractors and anyone else, so nothing gets lost or forgotten.' },
+    { i: ic('M8 11V8a4 4 0 0 1 8 0v3', '<rect x="5" y="11" width="14" height="10" rx="2"/>'), t: 'Encrypted and never sold', d: 'Your claim is backed up and encrypted, so it’s safe even if you lose your phone. Only you can see it, and we never sell your data.' },
   ];
   document.getElementById('feats').innerHTML = feats.map(f => `<div class="feat"><div class="ic">${f.i}</div><h3>${f.t}</h3><p>${f.d}</p></div>`).join('');
 
@@ -244,7 +244,7 @@ footer a{color:var(--muted)}
   const steps = [
     { t: 'Document the damage', d: 'Add photos, receipts and the things you lost, with ClaimTrail suggesting what to capture.' },
     { t: 'Send it to your adjuster', d: 'Email your claim summary or a reimbursement request with everything attached.' },
-    { t: 'Track it until you’re home', d: 'Follow repairs, payments and next steps until the claim is complete.' },
+    { t: 'Track it until you’re home', d: 'Follow payments, repairs and next steps until you’re back home.' },
   ];
   document.getElementById('steps').innerHTML = steps.map(s => `<div class="step"><div class="dot">${check}</div><div><h3>${s.t}</h3><p>${s.d}</p></div></div>`).join('');
 
