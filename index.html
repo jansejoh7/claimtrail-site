@@ -178,7 +178,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 <section class="band alt" id="pricing">
   <div class="wrap">
     <h2>Free to start. Pay only if you need more.</h2>
-    <p class="sub">Try it with your real claim first. Unlock unlimited photos, receipts and items when you’re ready.</p>
+    <p class="sub">Try it with your real claim first. Unlock unlimited photos, receipts, contacts and payments, and send everything to your adjuster, when you’re ready.</p>
     <div class="plans" id="plans"></div>
   </div>
 </section>
@@ -249,7 +249,7 @@ footer a{color:var(--muted)}
   document.getElementById('steps').innerHTML = steps.map(s => `<div class="step"><div class="dot">${check}</div><div><h3>${s.t}</h3><p>${s.d}</p></div></div>`).join('');
 
   const plans = [
-    { t: 'Free', p: '$0', d: 'Up to 10 photos, 3 receipts and 5 items, plus a preview of your claim summary.' },
+    { t: 'Free', p: '$0', d: 'Up to 25 photos, 10 receipts, 5 items, 3 logged contacts and 1 payment, plus a preview of anything you send to your adjuster.' },
     { t: 'Whole Claim Pass', p: '$19.99', u: ' one time', d: 'Everything unlocked for your whole claim. One payment, no subscription.', tag: 'Best for longer claims', best: true },
     { t: 'Monthly Pass', p: '$4.99', u: ' / month', d: 'Everything unlocked, month to month. Cancel anytime.' },
   ];
