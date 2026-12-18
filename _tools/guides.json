@@ -46,7 +46,10 @@
       "section": "Getting paid",
       "search": "insurance check less than estimate, deductible and depreciation",
       "links_to": "/tools/held-back-calculator.html",
-      "published": null
+      "published": "2026-12-18",
+      "description": "Why your insurance check is smaller than the estimate: deductibles, held-back depreciation, earlier payments and limits, and how to read your estimate.",
+      "cta_title": "See exactly where every dollar went",
+      "cta_text": "ClaimTrail tracks each estimate and check so you can see what’s been paid, what’s held back and what’s still owed. Coming soon to iPhone."
     },
     {
       "slug": "acv-vs-replacement-cost",
