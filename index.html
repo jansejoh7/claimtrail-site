@@ -180,6 +180,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
     <h2>Free to start. Pay only if you need more.</h2>
     <p class="sub">Try it with your real claim first. Unlock unlimited photos, receipts, contacts and payments, and send everything to your adjuster, when you’re ready.</p>
     <div class="plans" id="plans"></div>
+    <p class="plans-note" style="text-align:center;color:var(--muted);font-size:15px;line-height:1.5;margin:18px auto 0;max-width:640px">After your claim, Home Vault Pass keeps your home inventory going for $24.99 a year or $2.99 a month. Prices shown in US dollars; the App Store shows them in your own currency.</p>
   </div>
 </section>
 
@@ -251,8 +252,8 @@ footer a{color:var(--muted)}
 
   const plans = [
     { t: 'Free', p: '$0', d: 'Up to 25 photos, 10 receipts, 5 items, 9 logged contacts and 4 payments. Send your first reimbursement request free, and preview anything else before you send it.' },
-    { t: 'Whole Claim Pass', p: '$19.99', u: ' one time', d: 'Everything unlocked for your whole claim. One payment, no subscription.', tag: 'Best for longer claims', best: true },
-    { t: 'Monthly Pass', p: '$4.99', u: ' / month', d: 'Everything unlocked, month to month. Cancel anytime.' },
+    { t: 'Whole Claim Pass', p: '$29.99', u: ' one time', d: 'Everything unlocked for your whole claim. One payment, no subscription.', tag: 'Best for longer claims', best: true },
+    { t: 'Monthly Pass', p: '$6.99', u: ' / month', d: 'Everything unlocked, month to month. Cancel anytime.' },
   ];
   // Email signup: saved to the ClaimTrail Supabase project (table: waitlist).
   const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co';
