@@ -11,6 +11,18 @@
   {
    "slug": "recoverable-depreciation",
    "date": "2026-12-13"
+  },
+  {
+   "slug": "insurance-check-less-than-estimate",
+   "date": "2026-12-20"
+  },
+  {
+   "slug": "document-damage-for-insurance",
+   "date": "2026-12-20"
+  },
+  {
+   "slug": "first-48-hours-after-home-damage",
+   "date": "2026-12-20"
   }
  ]
 }
