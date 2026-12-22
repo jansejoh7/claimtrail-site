@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="p:domain_verify" content="bbfd7254dc245cdaa82050c4d760ae94"/>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ClaimTrail</title>
+<title>ClaimTrail: Home Insurance Claim Tracker App for iPhone</title>
+<link rel="canonical" href="https://claimtrail.app/">
+<meta property="og:title" content="ClaimTrail: Home Insurance Claim Tracker App for iPhone">
+<meta property="og:description" content="Photos, receipts, calls and payments for your home insurance claim, all in one place.">
+<meta property="og:url" content="https://claimtrail.app/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://claimtrail.app/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Landing page for ClaimTrail, an iPhone app that keeps a home insurance claim organized from the first photo to the final payment. Warm golden-hour cabin illustration, feature list, pricing and a Coming soon to the App Store badge with an email signup for launch news. App marketing website, product homepage.">
 <meta name="description" content="ClaimTrail keeps your home insurance claim organized, from the first photo to the final payment. For homeowners and renters. Coming soon to the App Store.">
 <style>
@@ -60,6 +67,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:700}
 .hero p.lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft);margin:18px 0 26px;max-width:32em}
+.hero .kind{margin:14px 0 0;font-size:clamp(17px,1.8vw,22px);font-weight:600;text-wrap:balance;color:var(--accentText)}
+.hero .kind+.lead{margin-top:10px}
 .hero .note{margin:16px 0 0;font-size:15px;color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .scene{position:relative;aspect-ratio:390/300;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(90,58,37,.22);background:#F3D4AE}
@@ -72,6 +81,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
   <div class="wrap">
     <div>
       <h1>Let’s get you back home.</h1>
+      <p class="kind">The home insurance claim app for iPhone</p>
       <p class="lead">ClaimTrail keeps your home insurance claim organized, from the first photo of the damage to the final payment. Everything your adjuster needs, in one place on your iPhone.</p>
       <div class="soon" aria-label="Coming soon to the App Store">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
@@ -181,6 +191,28 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
     <p class="sub">Try it with your real claim first. Unlock unlimited photos, receipts, contacts and payments, and send everything to your adjuster, when you’re ready.</p>
     <div class="plans" id="plans"></div>
     <p class="plans-note" style="text-align:center;color:var(--muted);font-size:15px;line-height:1.5;margin:18px auto 0;max-width:640px">After your claim, Home Vault Pass keeps your home inventory going for $24.99 a year or $2.99 a month. Prices shown in US dollars; the App Store shows them in your own currency.</p>
+  </div>
+</section>
+
+<style>
+.helps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:34px}
+.help{display:flex;flex-direction:column;background:var(--card);border:2px solid transparent;border-radius:20px;padding:22px;text-decoration:none;color:var(--ink)}
+.help.tool{border-color:var(--accent)}
+.help .k{font-size:13px;font-weight:700;color:var(--accentText);margin-bottom:8px}
+.help h3{font-size:19px;font-weight:600;line-height:1.25}
+.help p{margin:8px 0 16px;color:var(--soft);font-size:16px}
+.help .go{margin-top:auto;font-weight:600;font-size:16px;color:var(--accentText)}
+.help:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+.more{margin:24px 0 0;font-weight:600}
+</style>
+<section class="band" id="help">
+  <div class="wrap">
+    <h2>Free help while you wait</h2>
+    <p class="sub">Start today. When ClaimTrail launches, it tracks all of this for you.</p>
+    <div class="helps">
+      <a class="help tool" href="/tools/held-back-calculator.html"><span class="k">Free tool</span><h3>Held-back money calculator</h3><p>See what you’re owed, what’s still owed and what’s held back.</p><span class="go">Try the calculator ›</span></a><a class="help" href="/guides/recoverable-depreciation.html"><span class="k">Getting paid</span><h3>What is recoverable depreciation?</h3><p>How it works, and how to get your held-back money.</p><span class="go">Read the guide ›</span></a><a class="help" href="/guides/first-48-hours-after-home-damage.html"><span class="k">First steps</span><h3>Your first 48 hours after home damage</h3><p>A checklist for the first two days.</p><span class="go">Read the guide ›</span></a><a class="help" href="/guides/document-damage-for-insurance.html"><span class="k">Evidence</span><h3>How to document damage for a claim</h3><p>What to photograph in each room, and what to save.</p><span class="go">Read the guide ›</span></a>
+    </div>
+    <p class="more"><a href="/guides/">See all guides</a></p>
   </div>
 </section>
 

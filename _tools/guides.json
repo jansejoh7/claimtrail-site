@@ -16,7 +16,19 @@
       "description": "Why your first insurance check is smaller than the estimate, how recoverable depreciation works, and the steps to get your held-back money before the deadline.",
       "cta_title": "Never lose track of what’s held back",
       "cta_text": "ClaimTrail shows what’s been paid, what’s still owed and the checklist to get your held-back money, all in one place. Coming soon to iPhone.",
-      "published": "2026-12-10"
+      "published": "2026-12-10",
+      "resources": [
+        {
+          "org": "Tennessee Department of Commerce and Insurance",
+          "title": "Actual cash value v. replacement cost",
+          "url": "https://www.tn.gov/commerce/insurance/consumer-edu/homeowners/cash-replacement.html"
+        },
+        {
+          "org": "National Association of Insurance Commissioners",
+          "title": "Actual cash value vs. replacement cost coverage",
+          "url": "https://content.naic.org/article/whats-difference-between-actual-cash-value-coverage-and-replacement-cost-coverage"
+        }
+      ]
     },
     {
       "slug": "first-48-hours-after-home-damage",
@@ -27,7 +39,19 @@
       "published": "2026-12-11",
       "description": "What to do in the first two days after home damage: stay safe, report the claim, photograph everything, stop more damage and keep receipts.",
       "cta_title": "Start your claim on the right foot",
-      "cta_text": "ClaimTrail keeps your claim number, photos, receipts and every call with your adjuster in one place from day one. Coming soon to iPhone."
+      "cta_text": "ClaimTrail keeps your claim number, photos, receipts and every call with your adjuster in one place from day one. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "National Association of Insurance Commissioners",
+          "title": "Navigating the claims process: recover and rebuild",
+          "url": "https://content.naic.org/article/consumer_insight_navigating_claims_process_recover_rebuild.htm"
+        },
+        {
+          "org": "Minnesota Department of Commerce",
+          "title": "Filing a residential claim",
+          "url": "https://mn.gov/commerce/insurance/home/residential-claim/"
+        }
+      ]
     },
     {
       "slug": "document-damage-for-insurance",
@@ -38,7 +62,19 @@
       "published": "2026-12-15",
       "description": "How to photograph home damage for an insurance claim: what to capture in each room, what to save before you throw it out, and how to label it all.",
       "cta_title": "Keep every damage photo in one place",
-      "cta_text": "ClaimTrail helps you photograph damage room by room and keeps it with your receipts and belongings, ready for your adjuster. Coming soon to iPhone."
+      "cta_text": "ClaimTrail helps you photograph damage room by room and keeps it with your receipts and belongings, ready for your adjuster. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "Minnesota Department of Commerce",
+          "title": "Filing a residential claim",
+          "url": "https://mn.gov/commerce/insurance/home/residential-claim/"
+        },
+        {
+          "org": "National Association of Insurance Commissioners",
+          "title": "Navigating the claims process: recover and rebuild",
+          "url": "https://content.naic.org/article/consumer_insight_navigating_claims_process_recover_rebuild.htm"
+        }
+      ]
     },
     {
       "slug": "insurance-check-less-than-estimate",
@@ -49,7 +85,19 @@
       "published": "2026-12-18",
       "description": "Why your insurance check is smaller than the estimate: deductibles, held-back depreciation, earlier payments and limits, and how to read your estimate.",
       "cta_title": "See exactly where every dollar went",
-      "cta_text": "ClaimTrail tracks each estimate and check so you can see what’s been paid, what’s held back and what’s still owed. Coming soon to iPhone."
+      "cta_text": "ClaimTrail tracks each estimate and check so you can see what’s been paid, what’s held back and what’s still owed. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "Texas Department of Insurance",
+          "title": "Home policies: replacement cost or actual cash value?",
+          "url": "https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html"
+        },
+        {
+          "org": "National Association of Insurance Commissioners",
+          "title": "Navigating the claims process: recover and rebuild",
+          "url": "https://content.naic.org/article/consumer_insight_navigating_claims_process_recover_rebuild.htm"
+        }
+      ]
     },
     {
       "slug": "acv-vs-replacement-cost",

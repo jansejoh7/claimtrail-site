@@ -23,6 +23,9 @@ for g in [g for g in data['guides'] if g.get('published')]:
     }
     for k, ok in need.items():
         if not ok: problems.append(f"{g['slug']}: {k} ({words} words)" if k.startswith('550') else f"{g['slug']}: {k}")
+    rs = g.get('resources') or []
+    if len(rs) < 2 or not all(r.get('title') and r.get('org') and str(r.get('url', '')).startswith('https://') for r in rs):
+        problems.append(f"{g['slug']}: needs at least 2 official resources (title, org, https url) in guides.json")
     if re.search(r'\b(guarantee|guaranteed|always get|lawsuit|sue your insurer)\b', text, re.I): problems.append(f"{g['slug']}: risky wording (guarantee/always/sue)")
     if re.search(r'\d+\s?%\s+of\s+(people|homeowners|claims|policyholders)', text, re.I): problems.append(f"{g['slug']}: unsupported statistic")
     for href in re.findall(r'href="(/guides/[^"#]+\.html)"', h):

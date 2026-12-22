@@ -95,6 +95,18 @@ def page(path, title, desc, body, extra_css='', script='', jsonld=None, image=No
     return out
 
 
+def related(g, published, n=3):
+    # Other published guides: same section first, then the newest.
+    others = sorted([x for x in published if x['slug'] != g['slug']], key=lambda x: x['published'], reverse=True)
+    others.sort(key=lambda x: x['section'] != g['section'])
+    if not others: return ''
+    return '<h2>Related guides</h2>\n<ul>\n' + ''.join(f'<li><a href="/guides/{x["slug"]}.html">{x["title"]}</a></li>\n' for x in others[:n]) + '</ul>\n'
+
+def resources(g):
+    rs = g.get('resources') or []
+    if not rs: return ''
+    return '<h2>Official resources</h2>\n<ul>\n' + ''.join(f'<li><a href="{r["url"]}">{r["title"]}</a> ({r["org"]})</li>\n' for r in rs) + '</ul>\n'
+
 data = json.load(open(f'{SITE}/_tools/guides.json'))
 published = [g for g in data['guides'] if g.get('published')]
 DEFAULT_CTA = ('Get ClaimTrail when it launches', 'ClaimTrail tracks what you’re owed, what’s held back and every photo, receipt and call, so you can get back home sooner. Coming soon to iPhone.')
@@ -104,7 +116,7 @@ for g in published:
     path = f"/guides/{g['slug']}.html"
     cta = signup('guide-' + g['slug'][:40], g.get('cta_title') or DEFAULT_CTA[0], g.get('cta_text') or DEFAULT_CTA[1])
     pin_img = f"/pins/{g['slug']}.png" if os.path.exists(f"{SITE}/pins/{g['slug']}.png") else None
-    page(path, f"{g['title']} | ClaimTrail", g.get('description', g['title']), body + cta, image=pin_img,
+    page(path, f"{g['title']} | ClaimTrail", g.get('description', g['title']), body + cta + '\n' + related(g, published) + resources(g), image=pin_img,
          jsonld={"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "datePublished": g['published'],
                  "dateModified": g.get('updated', g['published']), "author": {"@type": "Organization", "name": "ClaimTrail"},
                  "publisher": {"@type": "Organization", "name": "Jansen Labs LLC"}})
@@ -121,7 +133,8 @@ idx += '<p class="note">New guides are added every Tuesday and Friday. These gui
 page('/guides/', 'Insurance claim guides for homeowners and renters | ClaimTrail',
      'Plain-language guides and free tools for homeowners and renters in the middle of an insurance claim.', idx)
 
-urls = [('/', None), ('/guides/', None)] + [(f"/guides/{g['slug']}.html", g.get('updated', g['published'])) for g in published] + [(t['path'], None) for t in data['tools']] + [('/privacy.html', None), ('/terms.html', None), ('/feedback.html', None)]
+HOME_UPDATED = '2026-12-21'  # change when index.html changes
+urls = [('/', HOME_UPDATED), ('/guides/', None)] + [(f"/guides/{g['slug']}.html", g.get('updated', g['published'])) for g in published] + [(t['path'], None) for t in data['tools']] + [('/privacy.html', None), ('/terms.html', None), ('/feedback.html', None), ('/support.html', None)]
 last = max([g.get('updated', g['published']) for g in published])
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>https://claimtrail.app{u}</loc><lastmod>{d or last}</lastmod></url>\n' for u, d in urls) + '</urlset>\n'
 open(f'{SITE}/sitemap.xml', 'w').write(sm)
