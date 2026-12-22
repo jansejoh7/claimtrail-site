@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actual cash value vs. replacement cost, in plain English | ClaimTrail</title>
+<meta name="description" content="Actual cash value vs. replacement cost explained simply: how each pays a claim, a worked roof example, and how to tell which your policy uses.">
+<link rel="canonical" href="https://claimtrail.app/guides/acv-vs-replacement-cost.html">
+<meta property="og:title" content="Actual cash value vs. replacement cost, in plain English | ClaimTrail">
+<meta property="og:description" content="Actual cash value vs. replacement cost explained simply: how each pays a claim, a worked roof example, and how to tell which your policy uses.">
+<meta property="og:url" content="https://claimtrail.app/guides/acv-vs-replacement-cost.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://claimtrail.app/pins/acv-vs-replacement-cost.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Actual cash value vs. replacement cost, in plain English", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "author": {"@type": "Organization", "name": "ClaimTrail"}, "publisher": {"@type": "Organization", "name": "Jansen Labs LLC"}}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F1E6,#211C18);--card:light-dark(#EFE5D3,#2E2722);--line:light-dark(#E0D2BB,#43392F);--ink:light-dark(#2A2620,#F4EBDD);--soft:light-dark(#4A3F35,#D9CBB4);--muted:light-dark(#6B5D4E,#B9AA93);--accent:#B5532E;--accentText:light-dark(#8F3F22,#E89A74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--accentText)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;max-width:1160px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:700;font-size:21px;letter-spacing:-.5px}
+.brand svg{width:32px;height:32px;flex:none}
+main{padding:clamp(28px,5vw,56px) 0 48px}
+h1{font-size:clamp(32px,4.5vw,44px);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.date{color:var(--muted);margin:0 0 24px;font-size:15px}
+.summary{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 28px}
+.summary h2{margin-top:0}
+h2{font-size:22px;line-height:1.25;margin:34px 0 8px;letter-spacing:-.01em}
+p,li{color:var(--soft)}
+ul{padding-left:1.2em}li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;max-width:1160px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}footer a{color:var(--muted)}
+
+.crumb{font-size:15px;color:var(--muted);margin:0 0 10px}.crumb a{color:var(--muted)}
+.answer{background:var(--card);border-radius:18px;padding:18px 20px;margin:0 0 8px}
+.answer p{margin:0;color:var(--ink)}
+table.ex{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:16px}
+table.ex td{padding:10px 4px;border-bottom:1px solid var(--line);color:var(--soft)}
+table.ex td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+table.ex tr.tot td{border-bottom:0;font-weight:700;color:var(--ink)}
+.cta{background:var(--card);border-radius:22px;padding:22px 22px 18px;margin:36px 0 0}
+.cta h2{margin-top:0}
+.signup{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.signup input[type=email]{flex:1 1 220px;min-height:50px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line);background:light-dark(#fff,#2E2722);color:var(--ink);font:inherit;font-size:16px}
+.signup button,.btnlink{min-height:50px;padding:0 20px;border:0;border-radius:14px;background:var(--accent);color:#FFF8EE;font:inherit;font-weight:600;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.signup button[disabled]{opacity:.6}
+.msg{flex-basis:100%;margin:0;font-size:15px;min-height:1.4em;color:var(--muted)}.msg.ok{color:#4F6B4A;font-weight:600}.msg.err{color:#B5532E}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.note{font-size:15px;color:var(--muted)}
+</style>
+<script src="/from.js"></script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/" aria-label="ClaimTrail home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EFC596"/><rect x="24" y="18" width="52" height="72" rx="6" fill="#8A5233"/><rect x="30" y="26" width="40" height="58" rx="3" fill="#F7F1E6"/><rect x="40" y="13" width="20" height="10" rx="3" fill="#3B3330"/><rect x="43" y="38" width="14" height="9" fill="#B5532E"/><polygon points="40,39 50,31 60,39" fill="#B5532E"/><path d="M35 59 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="58" width="17" height="3.5" rx="1.5" fill="#C9B79E"/><path d="M35 71 l3 3 l5 -6" fill="none" stroke="#4F6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="47" y="70" width="12" height="3.5" rx="1.5" fill="#C9B79E"/></svg>ClaimTrail</a><nav style="display:flex;gap:18px;font-size:16px;font-weight:600"><a href="/guides/" style="color:var(--ink);text-decoration:none">Guides</a><a href="/#signup" style="color:var(--accentText);text-decoration:none">Get notified</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/guides/">Guides</a> › Getting paid</p>
+<h1>Actual cash value vs. replacement cost, in plain English</h1>
+<p class="date">Updated December 22, 2026 · 5 minute read</p>
+
+<div class="answer"><p><strong>Short answer:</strong> replacement cost pays what it costs to repair or replace something today, minus your deductible. Actual cash value pays what the thing was worth just before the damage, which is the replacement cost minus an amount for age and wear. Your policy decides which one applies, and it can be different for your house, your roof and your belongings.</p></div>
+
+<h2>The two terms, side by side</h2>
+<ul>
+<li><strong>Replacement cost value (RCV):</strong> the cost to repair or replace the damaged property with something of like kind and quality at today’s prices. A ten-year-old couch is valued at what a similar new couch costs now.</li>
+<li><strong>Actual cash value (ACV):</strong> the value of the property right before the loss. It’s usually figured as the replacement cost minus depreciation, an amount for age, wear and condition. That same couch might be worth only a fraction of a new one.</li>
+</ul>
+<p>Replacement cost is also not the same as your home’s market value. Market value includes the land and swings with the real estate market, while replacement cost is only about rebuilding or replacing what was damaged.</p>
+
+<h2>How the payout works on each kind of policy</h2>
+<p>On an <strong>actual cash value</strong> policy, the insurer subtracts depreciation and your deductible, and that’s the payment. The depreciation is not paid back later.</p>
+<p>On a <strong>replacement cost</strong> policy, many insurers still pay in two steps. The first check is usually the actual cash value. The depreciation is held back until you repair or replace the item and send proof, then paid as a second check. That held-back amount is called <a href="/guides/recoverable-depreciation.html">recoverable depreciation</a>, and getting it back usually comes with a deadline set in your policy.</p>
+
+<h2>An example with real numbers</h2>
+<p>Say a storm ruins a roof that would cost $12,000 to replace today. The roof is 12 years old, and the adjuster depreciates it by $5,400. The deductible is $1,500.</p>
+<table class="ex">
+<tr><td>Replacement cost (the estimate)</td><td>$12,000</td></tr>
+<tr><td>Minus depreciation</td><td>−$5,400</td></tr>
+<tr><td>Minus your deductible</td><td>−$1,500</td></tr>
+<tr class="tot"><td>First payment on either policy</td><td>$5,100</td></tr>
+<tr class="tot"><td>Paid later on a replacement cost policy, after the roof is replaced</td><td>$5,400</td></tr>
+</table>
+<p class="note">On the replacement cost policy, the total comes to $10,500: the estimate minus the deductible. On the actual cash value policy, the total stays at $5,100.</p>
+<p><a href="/tools/held-back-calculator.html">Try the numbers from your own estimate in the held-back money calculator →</a></p>
+<p>The older the property, the bigger the depreciation and the wider the gap between the two. On a very old roof with an actual cash value policy, the depreciation plus the deductible can come close to the whole estimate.</p>
+
+<h2>How to tell which one you have</h2>
+<p>Look for the “Loss Settlement” or “Conditions” section of your policy, and check your declarations page for any endorsements. Read each part separately, because one policy can mix the two:</p>
+<ul>
+<li><strong>The house itself:</strong> often replacement cost, sometimes only if it’s insured for at least a set share of its full rebuilding cost.</li>
+<li><strong>Your roof:</strong> some policies settle roofs at actual cash value, or use a payment schedule based on the roof’s age, even when the rest of the house is replacement cost.</li>
+<li><strong>Your belongings:</strong> on many homeowners and renters policies, belongings are actual cash value unless you added replacement cost coverage for them.</li>
+<li><strong>Fences, sheds and other structures:</strong> these can follow different rules again.</li>
+</ul>
+<p>If the wording is hard to follow, ask your agent or your adjuster to tell you in writing which settlement method applies to each part of your claim.</p>
+
+<h2>How depreciation is figured</h2>
+<p>There’s no single formula. Adjusters usually look at an item’s age, its expected useful life and its condition, and often use estimating software or their company’s guidelines. Clothing and electronics tend to lose value faster than solid furniture or appliances.</p>
+<p>Because it involves judgment, depreciation is one of the most common things people question. A few things that can help:</p>
+<ul>
+<li>Ask for depreciation item by item, not one flat percentage across everything.</li>
+<li>Share proof of condition, such as photos, receipts or records of recent upgrades. A roof replaced five years ago shouldn’t be depreciated like the original.</li>
+<li>Ask whether labor is being depreciated. Some states limit or bar depreciating labor costs, and the rules differ from state to state.</li>
+<li>If you disagree, ask the insurer to explain the calculation in writing.</li>
+</ul>
+
+<h2>Which one costs more?</h2>
+<p>Replacement cost coverage usually costs more in premium because it can pay more on a claim. Actual cash value coverage is cheaper up front, but you’ll cover more of the cost of replacing older things yourself. If you’re not in the middle of a claim, it’s worth asking your agent what it would cost to switch any part of your policy to replacement cost.</p>
+<p>If you are in a claim now, keep track of the actual cash value paid, the depreciation held back and your deadline for each part. ClaimTrail keeps those numbers together so you can see what’s still owed at a glance.</p>
+
+<h2>Good to know</h2>
+<ul>
+<li>On a replacement cost policy, if you spend less than the estimate, the insurer usually pays only what you actually spent.</li>
+<li>If you decide not to repair or replace something, you may get only the actual cash value for it.</li>
+<li>Policies, insurers and state rules vary. Your policy and your adjuster are the final word, and your state insurance department can help if you have questions about how your claim was handled.</li>
+</ul>
+<p class="note">This guide is general information, not legal or financial advice. If a claim is disputed, consider talking to a licensed professional.</p>
+<div class="cta" id="signup"><h2>Know what each part of your claim pays</h2><p>ClaimTrail tracks the actual cash value paid, the depreciation held back and your deadline for each part of your claim. Coming soon to iPhone.</p>
+<form class="signup" data-signup data-source="guide-acv-vs-replacement-cost" novalidate><input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label for="em-guide-acv-vs-replacement-cost" style="position:absolute;left:-9999px">Your email</label><input id="em-guide-acv-vs-replacement-cost" type="email" name="email" placeholder="Your email" autocomplete="email" required><button type="submit">Notify me</button><p class="msg" role="status"></p></form></div>
+<h2>Related guides</h2>
+<ul>
+<li><a href="/guides/insurance-check-less-than-estimate.html">Why your insurance check is less than the estimate</a></li>
+<li><a href="/guides/recoverable-depreciation.html">What is recoverable depreciation, and how do you get it back?</a></li>
+<li><a href="/guides/document-damage-for-insurance.html">How to document damage for an insurance claim (photos that get paid)</a></li>
+</ul>
+<h2>Official resources</h2>
+<ul>
+<li><a href="https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html">Home policies: replacement cost or actual cash value?</a> (Texas Department of Insurance)</li>
+<li><a href="https://content.naic.org/article/whats-difference-between-actual-cash-value-coverage-and-replacement-cost-coverage">Actual cash value vs. replacement cost coverage</a> (National Association of Insurance Commissioners)</li>
+<li><a href="https://uphelp.org/claim-guidance-publications/depreciation-basics/">Depreciation basics</a> (United Policyholders)</li>
+</ul>
+
+</div></main>
+<footer><div class="wrap"><span>© 2026 Jansen Labs LLC. ClaimTrail is not an insurance company.</span><nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:support@claimtrail.app">support@claimtrail.app</a></nav></div></footer>
+<script>
+(() => {
+  const SB = 'https://wrkvzyhsiwlsbztqenyc.supabase.co', KEY = 'sb_publishable_QGAe4n0Z69iGs4bGpqNgGA_g8E2VCe-';
+  const withFrom = (s) => { const w = window.ctFrom && window.ctFrom(); return w ? `${s} · from ${w.ch} · landed ${w.page}`.slice(0, 200) : s; };
+  const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  document.querySelectorAll('[data-signup]').forEach((f) => {
+    const input = f.querySelector('input[type=email]'), trap = f.querySelector('input[name=website]'), btn = f.querySelector('button'), msg = f.querySelector('.msg');
+    const say = (t, c) => { msg.textContent = t; msg.className = 'msg' + (c ? ' ' + c : ''); };
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const ok = 'You’re on the list. We’ll email you when ClaimTrail launches.';
+      if ((trap && trap.value) || performance.now() < 2000) { say(ok, 'ok'); input.value = ''; return; }
+      const email = input.value.trim().toLowerCase();
+      if (!EMAIL.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
+      btn.disabled = true; say('Adding you…');
+      try {
+        let res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: withFrom(f.dataset.source || 'website') }) });
+        if (!res.ok && res.status !== 409) res = await fetch(SB + '/rest/v1/waitlist', { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: f.dataset.source || 'website' }) });
+        if (res.ok || res.status === 409) { say(ok, 'ok'); input.value = ''; } else say('That didn’t go through. Please try again in a moment.', 'err');
+      } catch (err) { say('Couldn’t connect. Please check your connection and try again.', 'err'); } finally { btn.disabled = false; }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

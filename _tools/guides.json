@@ -105,7 +105,27 @@
       "section": "Getting paid",
       "search": "actual cash value vs replacement cost",
       "links_to": "/tools/held-back-calculator.html",
-      "published": null
+      "published": "2026-12-22",
+      "description": "Actual cash value vs. replacement cost explained simply: how each pays a claim, a worked roof example, and how to tell which your policy uses.",
+      "cta_title": "Know what each part of your claim pays",
+      "cta_text": "ClaimTrail tracks the actual cash value paid, the depreciation held back and your deadline for each part of your claim. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "Texas Department of Insurance",
+          "title": "Home policies: replacement cost or actual cash value?",
+          "url": "https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html"
+        },
+        {
+          "org": "National Association of Insurance Commissioners",
+          "title": "Actual cash value vs. replacement cost coverage",
+          "url": "https://content.naic.org/article/whats-difference-between-actual-cash-value-coverage-and-replacement-cost-coverage"
+        },
+        {
+          "org": "United Policyholders",
+          "title": "Depreciation basics",
+          "url": "https://uphelp.org/claim-guidance-publications/depreciation-basics/"
+        }
+      ]
     },
     {
       "slug": "receipts-to-keep-during-a-claim",
