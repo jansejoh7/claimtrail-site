@@ -133,7 +133,27 @@
       "section": "Evidence",
       "search": "can I claim hotel on insurance, additional living expenses",
       "links_to": "/guides/document-damage-for-insurance.html",
-      "published": null
+      "published": "2026-12-25",
+      "description": "Which receipts to keep during a home insurance claim, from emergency repairs and hotel bills to replacement items, and what insurers usually pay.",
+      "cta_title": "Never lose a claim receipt again",
+      "cta_text": "ClaimTrail lets you snap every receipt and file it under the right part of your claim, so your totals are ready for your adjuster. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "National Association of Insurance Commissioners",
+          "title": "What are additional living expenses and how can insurance help?",
+          "url": "https://content.naic.org/article/what-are-additional-living-expenses-and-how-can-insurance-help"
+        },
+        {
+          "org": "Texas Department of Insurance",
+          "title": "Additional living expenses",
+          "url": "https://tdi.texas.gov/tips/additional-living-expenses.html"
+        },
+        {
+          "org": "North Carolina Department of Insurance",
+          "title": "Loss prevention and aftermath",
+          "url": "https://www.ncdoi.gov/consumers/homeowners-insurance/loss-prevention-and-aftermath"
+        }
+      ]
     },
     {
       "slug": "home-inventory-list-for-a-claim",
