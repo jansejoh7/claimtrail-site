@@ -79,9 +79,9 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 @keyframes drift{50%{transform:translate(4px,-5px);opacity:.75}}
 .phone{display:block;height:auto;background:#F7F1E6;border:7px solid #2A2620;border-radius:36px;box-shadow:0 18px 44px rgba(42,38,32,.28)}
 .stage{position:relative;padding-bottom:54px}
-.stage .scene{aspect-ratio:390/400}
-.lead-phone{position:absolute;left:6%;bottom:0;width:min(46%,268px)}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scene{border-radius:22px}.stage .scene{aspect-ratio:390/420}.lead-phone{left:5%;width:min(56%,220px)}}
+.stage .scene{aspect-ratio:340/349}
+.lead-phone{position:absolute;right:3%;bottom:0;width:min(40%,240px)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scene{border-radius:22px}.hero{padding-bottom:0}.stage{padding:0;height:calc((100vw - 2*max(5vw,18px))*1.0265 + 236px);clip-path:inset(-60px -60px 0)}.lead-phone{position:static;width:min(68%,250px);margin:-74px auto 0;position:relative}}
 </style>
 <section class="hero" id="top">
   <div class="wrap">
@@ -103,16 +103,16 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
       </form>
     </div>
     <div class="stage">
-    <div class="scene" role="img" aria-label="A cabin in golden-hour hills with a trail leading home">
-      <svg viewBox="0 80 390 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <rect x="0" y="-600" width="390" height="980" fill="#F3D4AE"/>
-        <rect y="150" width="390" height="230" fill="#EFC596"/>
+    <div class="scene" role="img" aria-label="A blue SUV on the trail to a cabin in golden-hour hills">
+      <svg viewBox="125 62 340 349" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="0" y="-600" width="520" height="1100" fill="#F3D4AE"/>
+        <rect y="150" width="520" height="320" fill="#EFC596"/>
         <circle cx="292" cy="140" r="40" fill="#F8E6C2"/>
-        <polygon points="0,212 38,178 82,198 128,160 172,192 218,166 262,186 308,152 352,182 390,166 390,270 0,270" fill="#C9AE90"/>
-        <polygon points="0,232 60,206 110,226 170,198 230,224 290,204 340,222 390,208 390,280 0,280" fill="#B49A7C"/>
-        <path d="M0 256 Q 80 212 160 238 T 320 228 T 390 232 V380 H0Z" fill="#9C9A72"/>
+        <polygon points="0,212 38,178 82,198 128,160 172,192 218,166 262,186 308,152 352,182 390,166 436,190 480,168 520,184 520,270 0,270" fill="#C9AE90"/>
+        <polygon points="0,232 60,206 110,226 170,198 230,224 290,204 340,222 390,208 450,226 520,206 520,280 0,280" fill="#B49A7C"/>
+        <path d="M0 256 Q 80 212 160 238 T 320 228 Q 400 192 520 224 V440 H0Z" fill="#9C9A72"/>
         <polygon points="40,236 47,214 54,236" fill="#6E7556"/><polygon points="56,232 64,206 72,232" fill="#6E7556"/><polygon points="100,228 107,208 114,228" fill="#6E7556"/><polygon points="318,228 326,204 334,228" fill="#6E7556"/><polygon points="336,232 343,212 350,232" fill="#6E7556"/>
-        <path d="M0 304 Q 120 262 240 292 T 390 282 V380 H0Z" fill="#6B7650"/>
+        <path d="M0 304 Q 120 262 240 292 Q 350 320 520 262 V440 H0Z" fill="#6B7650"/>
         <path d="M70 380 C 130 342, 96 318, 172 304 S 246 296, 236 292" fill="none" stroke="#D6AA78" stroke-width="13" stroke-linecap="round"/>
         <rect x="228" y="254" width="66" height="40" fill="#8A5233"/>
         <path d="M228 262H294M228 270H294M228 278H294M228 286H294" stroke="#6F3F26" stroke-width="1.5"/>
@@ -142,7 +142,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
         </g>
         <polygon points="0,380 0,250 16,300 10,300 26,340 18,340 34,380" fill="#3F4A36"/>
         <polygon points="30,380 44,300 58,380" fill="#46523C"/>
-        <polygon points="390,380 390,240 372,296 380,296 362,340 372,340 352,380" fill="#3F4A36"/>
+        <polygon points="480,440 480,250 458,312 467,312 446,362 457,362 434,440" fill="#3F4A36"/>
       </svg>
     </div>
       <img class="phone lead-phone" src="/app/money.jpg" width="390" height="800" alt="The ClaimTrail Money screen: $7,200 paid of $17,450 owed, with $10,250 held back">
@@ -279,7 +279,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
       <details><summary>What do I get for free?</summary><p>Up to 25 photos, 10 receipts, 5 items, 9 logged contacts and 4 payments, plus your first reimbursement request. You can preview any report before you pay.</p></details>
       <details><summary>Where is my information kept?</summary><p>On your iPhone, with an encrypted backup in your ClaimTrail account so it’s safe if you lose your phone. We never sell it, and you can delete it anytime. <a href="/privacy.html">Read the privacy policy</a></p></details>
       <details><summary>Will it get me a bigger payout?</summary><p>No app can promise that. ClaimTrail shows what’s been paid and what’s held back, based on what you enter, so you know what to ask about. It isn’t legal or financial advice.</p></details>
-      <details><summary>Is there an Android version?</summary><p>Not yet. ClaimTrail is launching on iPhone first.</p></details>
+      <details><summary>Is there an Android version?</summary><p>Not yet. iPhone comes first, and we hope to bring ClaimTrail to Android after that. Join the email list and we’ll let you know.</p></details>
     </div>
   </div>
 </section>
