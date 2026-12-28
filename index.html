@@ -151,12 +151,23 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .feat .ic{width:46px;height:46px;border-radius:14px;background:#F6E3C4;display:grid;place-items:center;margin-bottom:14px}
 .feat h3{font-size:19px;font-weight:600;margin-bottom:6px}
 .feat p{margin:0;color:var(--soft);font-size:16px}
+.band .founder{color:var(--ink);font-weight:600;max-width:600px;line-height:1.45}
+.band .founder-by{font-size:16px;margin-top:8px}
+.sample{margin-top:18px;background:var(--bg);border-radius:20px;padding:22px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.sample>div{flex:1 1 240px}
+.sample h3{font-size:19px;font-weight:600;margin:0 0 6px}
+.sample p{margin:0;color:var(--soft);font-size:16px}
 </style>
 <section class="band alt" id="features">
   <div class="wrap">
     <h2>Your whole claim, in one place</h2>
-    <p class="sub">No more digging through texts, email threads and a shoebox of receipts when your adjuster asks for something.</p>
+    <p class="sub founder">“I tracked my own house fire claim for 17 months in a spreadsheet. ClaimTrail is the app I wish I’d had.”</p>
+    <p class="sub founder-by">John, founder of ClaimTrail</p>
     <div class="grid" id="feats"></div>
+    <div class="sample">
+      <div><h3>See what your adjuster gets</h3><p>A sample claim summary, made with ClaimTrail from a made-up water leak.</p></div>
+      <a class="btn" href="/sample-claim-summary.pdf" target="_blank" rel="noopener">View the sample PDF</a>
+    </div>
   </div>
 </section>
 
