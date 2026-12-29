@@ -161,7 +161,27 @@
       "section": "Evidence",
       "search": "contents list insurance claim, home inventory for insurance",
       "links_to": "/guides/document-damage-for-insurance.html",
-      "published": null
+      "published": "2026-12-29",
+      "description": "How to make a home inventory list for an insurance claim: what to record for each item, how to remember what you had and how to price it.",
+      "cta_title": "Build your inventory room by room",
+      "cta_text": "ClaimTrail helps you list belongings room by room with photos, receipts and replacement prices, ready to send your adjuster. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "United Policyholders",
+          "title": "Home inventory and contents claim tips",
+          "url": "https://uphelp.org/claim-guidance-library/home-inventory-and-contents-claim-tips/"
+        },
+        {
+          "org": "Texas Department of Insurance",
+          "title": "A home inventory: why you need it and how to do it",
+          "url": "https://www.tdi.texas.gov/tips/home-inventory.html"
+        },
+        {
+          "org": "Wisconsin Office of the Commissioner of Insurance",
+          "title": "Personal property home inventory",
+          "url": "https://oci.wi.gov/Pages/Consumers/PI-224.aspx"
+        }
+      ]
     },
     {
       "slug": "talking-to-your-adjuster",
