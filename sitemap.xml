@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://claimtrail.app/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://claimtrail.app/guides/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://claimtrail.app/guides/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://claimtrail.app/guides/recoverable-depreciation.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://claimtrail.app/guides/first-48-hours-after-home-damage.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://claimtrail.app/guides/document-damage-for-insurance.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -9,9 +9,10 @@
   <url><loc>https://claimtrail.app/guides/acv-vs-replacement-cost.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://claimtrail.app/guides/receipts-to-keep-during-a-claim.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://claimtrail.app/guides/home-inventory-list-for-a-claim.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://claimtrail.app/tools/held-back-calculator.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://claimtrail.app/privacy.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://claimtrail.app/terms.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://claimtrail.app/feedback.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://claimtrail.app/support.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://claimtrail.app/guides/talking-to-your-adjuster.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://claimtrail.app/tools/held-back-calculator.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://claimtrail.app/privacy.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://claimtrail.app/terms.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://claimtrail.app/feedback.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://claimtrail.app/support.html</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>

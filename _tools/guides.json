@@ -189,7 +189,27 @@
       "section": "Working with your insurer",
       "search": "questions to ask insurance adjuster",
       "links_to": "/guides/first-48-hours-after-home-damage.html",
-      "published": null
+      "published": "2027-01-01",
+      "description": "What to ask your insurance adjuster, how to prepare for the inspection, what to write down after every call, and what to do if things stall.",
+      "cta_title": "Keep every adjuster call on record",
+      "cta_text": "ClaimTrail logs each call, email and promise from your adjuster with next steps, so nothing slips through the cracks. Coming soon to iPhone.",
+      "resources": [
+        {
+          "org": "Texas Department of Insurance",
+          "title": "Working with an adjuster",
+          "url": "https://tdi.texas.gov/tips/working-with-adjuster.html"
+        },
+        {
+          "org": "Maryland Insurance Administration",
+          "title": "Working with the insurance adjuster",
+          "url": "https://insurance.maryland.gov/Consumer/Documents/publicnew/WORKING-WITH-THE-INSURANCE-ADJUSTER.pdf"
+        },
+        {
+          "org": "United Policyholders",
+          "title": "Speak UP: How to communicate with your insurance company",
+          "url": "https://uphelp.org/claim-guidance-publications/speak-up-how-to-communicate-with-your-insurance-company/"
+        }
+      ]
     },
     {
       "slug": "water-damage-claim-step-by-step",
